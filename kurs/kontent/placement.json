@@ -1,0 +1,516 @@
+{
+ "savollar": [
+  {
+   "daraja": "A1",
+   "bolim": "Grammatika",
+   "s": "I ___ a student.",
+   "v": [
+    "am",
+    "are",
+    "be",
+    "is"
+   ],
+   "t": 0
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Grammatika",
+   "s": "She ___ from Tashkent.",
+   "v": [
+    "be",
+    "am",
+    "are",
+    "is"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Grammatika",
+   "s": "___ is my bag. (yaqinda, bitta)",
+   "v": [
+    "This",
+    "These",
+    "Those",
+    "They"
+   ],
+   "t": 0
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Grammatika",
+   "s": "I have ___ apple.",
+   "v": [
+    "—",
+    "the",
+    "a",
+    "an"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Luğat",
+   "s": "\"Book\" — tarjimasi?",
+   "v": [
+    "daftar",
+    "ruçka",
+    "sumka",
+    "kitob"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Grammatika",
+   "s": "There ___ two cats in the room.",
+   "v": [
+    "are",
+    "am",
+    "be",
+    "is"
+   ],
+   "t": 0
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Grammatika",
+   "s": "He ___ swim very well.",
+   "v": [
+    "can to",
+    "can",
+    "is can",
+    "cans"
+   ],
+   "t": 1
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Grammatika",
+   "s": "My brother ___ football every day.",
+   "v": [
+    "play",
+    "plays",
+    "playing",
+    "is play"
+   ],
+   "t": 1
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Grammatika",
+   "s": "___ you like pizza?",
+   "v": [
+    "Does",
+    "Is",
+    "Are",
+    "Do"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Luğat",
+   "s": "\"Monday\" dan keyin qaysi kun keladi?",
+   "v": [
+    "Tuesday",
+    "Sunday",
+    "Thursday",
+    "Friday"
+   ],
+   "t": 0
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Grammatika",
+   "s": "Look! The children ___ in the garden.",
+   "v": [
+    "plays",
+    "is playing",
+    "play",
+    "are playing"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "A1",
+   "bolim": "Grammatika",
+   "s": "I ___ at home yesterday.",
+   "v": [
+    "was",
+    "were",
+    "is",
+    "am"
+   ],
+   "t": 0
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Grammatika",
+   "s": "We ___ to Samarkand last summer.",
+   "v": [
+    "went",
+    "goes",
+    "go",
+    "gone"
+   ],
+   "t": 0
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Grammatika",
+   "s": "___ you see the film yesterday?",
+   "v": [
+    "Were",
+    "Do",
+    "Did",
+    "Are"
+   ],
+   "t": 2
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Grammatika",
+   "s": "My sister is ___ than me.",
+   "v": [
+    "more tall",
+    "tall",
+    "tallest",
+    "taller"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Grammatika",
+   "s": "This is the ___ book I have ever read.",
+   "v": [
+    "better",
+    "best",
+    "good",
+    "most good"
+   ],
+   "t": 1
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Grammatika",
+   "s": "I ___ TV when you called me.",
+   "v": [
+    "watch",
+    "am watching",
+    "watched",
+    "was watching"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Grammatika",
+   "s": "You ___ wear a uniform at school. It's a rule.",
+   "v": [
+    "would",
+    "can",
+    "may",
+    "must"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Grammatika",
+   "s": "There isn't ___ milk in the fridge.",
+   "v": [
+    "many",
+    "any",
+    "some",
+    "a"
+   ],
+   "t": 1
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Grammatika",
+   "s": "I think it ___ rain tomorrow.",
+   "v": [
+    "is",
+    "was",
+    "does",
+    "will"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Luğat",
+   "s": "\"Expensive\" sözining qarama-qarşisi?",
+   "v": [
+    "cheap",
+    "easy",
+    "rich",
+    "small"
+   ],
+   "t": 0
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Grammatika",
+   "s": "She is good ___ English.",
+   "v": [
+    "in",
+    "at",
+    "on",
+    "with"
+   ],
+   "t": 1
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Grammatika",
+   "s": "How ___ money do you have?",
+   "v": [
+    "lot",
+    "many",
+    "much",
+    "more"
+   ],
+   "t": 2
+  },
+  {
+   "daraja": "A2",
+   "bolim": "Reading",
+   "s": "\"Ali gets up at 7. He has breakfast and goes to school at 8.\" Ali qaçon maktabga boradi?",
+   "v": [
+    "9 da",
+    "8 da",
+    "Matnda yöq",
+    "7 da"
+   ],
+   "t": 1
+  },
+  {
+   "daraja": "B1",
+   "bolim": "Grammatika",
+   "s": "I have lived here ___ 2015.",
+   "v": [
+    "from",
+    "at",
+    "since",
+    "for"
+   ],
+   "t": 2
+  },
+  {
+   "daraja": "B1",
+   "bolim": "Grammatika",
+   "s": "___ you ever ___ to London?",
+   "v": [
+    "Did / go",
+    "Do / go",
+    "Are / gone",
+    "Have / been"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "B1",
+   "bolim": "Grammatika",
+   "s": "If it rains tomorrow, we ___ at home.",
+   "v": [
+    "will stay",
+    "stayed",
+    "would stay",
+    "stay"
+   ],
+   "t": 0
+  },
+  {
+   "daraja": "B1",
+   "bolim": "Grammatika",
+   "s": "If I ___ rich, I would buy a house.",
+   "v": [
+    "am",
+    "be",
+    "was / were",
+    "will be"
+   ],
+   "t": 2
+  },
+  {
+   "daraja": "B1",
+   "bolim": "Grammatika",
+   "s": "This house ___ in 1990.",
+   "v": [
+    "was built",
+    "has built",
+    "built",
+    "is building"
+   ],
+   "t": 0
+  },
+  {
+   "daraja": "B1",
+   "bolim": "Grammatika",
+   "s": "The man ___ lives next door is a doctor.",
+   "v": [
+    "what",
+    "whose",
+    "which",
+    "who"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "B1",
+   "bolim": "Grammatika",
+   "s": "I'm looking forward to ___ you.",
+   "v": [
+    "saw",
+    "see",
+    "seeing",
+    "be seen"
+   ],
+   "t": 2
+  },
+  {
+   "daraja": "B1",
+   "bolim": "Luğat",
+   "s": "\"Give up\" ma'nosi?",
+   "v": [
+    "qaytarmoq",
+    "sovğa qilmoq",
+    "kötarmoq",
+    "taşlab qöymoq"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "B1",
+   "bolim": "Grammatika",
+   "s": "He said that he ___ tired.",
+   "v": [
+    "was",
+    "be",
+    "is",
+    "has"
+   ],
+   "t": 0
+  },
+  {
+   "daraja": "B1",
+   "bolim": "Reading",
+   "s": "\"Although it was raining, they went for a walk.\" Ular nima qildi?",
+   "v": [
+    "Uyda qolişdi",
+    "Matnda yöq",
+    "Sayr qilişdi",
+    "Yomğirni kutişdi"
+   ],
+   "t": 2
+  },
+  {
+   "daraja": "B2",
+   "bolim": "Grammatika",
+   "s": "If I had studied harder, I ___ the exam.",
+   "v": [
+    "passed",
+    "will pass",
+    "would pass",
+    "would have passed"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "B2",
+   "bolim": "Grammatika",
+   "s": "By the time we arrived, the film ___.",
+   "v": [
+    "starts",
+    "had started",
+    "has started",
+    "started"
+   ],
+   "t": 1
+  },
+  {
+   "daraja": "B2",
+   "bolim": "Grammatika",
+   "s": "She asked me where ___.",
+   "v": [
+    "did I live",
+    "I lived",
+    "do I live",
+    "I live?"
+   ],
+   "t": 1
+  },
+  {
+   "daraja": "B2",
+   "bolim": "Grammatika",
+   "s": "I wish I ___ more free time.",
+   "v": [
+    "having",
+    "will have",
+    "had",
+    "have"
+   ],
+   "t": 2
+  },
+  {
+   "daraja": "B2",
+   "bolim": "Luğat",
+   "s": "\"Reluctant\" ma'nosi?",
+   "v": [
+    "tez",
+    "majbur",
+    "xursand",
+    "istamay, ikkilanib"
+   ],
+   "t": 3
+  },
+  {
+   "daraja": "B2",
+   "bolim": "Grammatika",
+   "s": "Not only ___ late, but he also forgot his books.",
+   "v": [
+    "he is",
+    "he was",
+    "is he",
+    "was he"
+   ],
+   "t": 3
+  }
+ ],
+ "natijalar": [
+  {
+   "dan": 0,
+   "gacha": 8,
+   "daraja": "A0",
+   "izoh": "1-bosqiç, 1-darsdan"
+  },
+  {
+   "dan": 9,
+   "gacha": 14,
+   "daraja": "A1 (boşlanğiç)",
+   "izoh": "1-bosqiç, diagnostika bilan bilgan mavzular ötkaziladi"
+  },
+  {
+   "dan": 15,
+   "gacha": 24,
+   "daraja": "A2",
+   "izoh": "2-bosqiç"
+  },
+  {
+   "dan": 25,
+   "gacha": 34,
+   "daraja": "B1",
+   "izoh": "3-bosqiç"
+  },
+  {
+   "dan": 35,
+   "gacha": 40,
+   "daraja": "B2",
+   "izoh": "4-bosqiç (CEFR tayyorgarlik)"
+  }
+ ]
+}

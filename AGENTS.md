@@ -91,6 +91,33 @@ Yana `reja.json` (30 kunlik kontent reja: YouTube, Instagram, Telegram) bo'yicha
 - Ranglar: binafsha `#a21caf` (asosiy), sariq `#ffc83d` (urg'u), oq. Logoda nutq pufakchasi ichida "e" harfi.
 - Logoni o'zgartirsangiz, `brend/` va `app/logo.png` ni birga yangilang.
 
+## Kurs boti (`kurs/`)
+
+«Ingliz tili 0 dan» onlayn kursi: o'quvchi bilan suhbatlashadigan **alohida** bot (o'z tokeni `KURS_BOT_TOKEN`). Kanal botiga tegmaydi. «Bot faqat yuboradi» qoidasi kurs botiga taalluqli emas: u xabar va tugmalarni qabul qiladi (long polling). Foydalanuvchiga chiqadigan matnlar yangi alifboda (ş, ç, ğ, ö).
+
+| Fayl | Vazifasi |
+|---|---|
+| `kurs/bot.js` | `npm run kurs`: doimiy ishlaydi (Railway, `railway.json`). Baza `KURS_BAZA` (standart `kurs.db`) |
+| `kurs/ishlov.js` | Suhbat mantiqi: menyu, placement test, darslar, diagnostika, mandarin, ota-ona, tarif va chek. Tarmoqqa o'zi chiqmaydi |
+| `kurs/mantiq.js` | Qoidalar va raqamlar: tariflar, narx, mandarin, diagnostika chegaralari, bepul darslar soni |
+| `kurs/baza.js` | Kurs bazasi: `foydalanuvchilar`, `darslar_holati`, `javoblar`, `tolovlar` |
+| `kurs/telegram.js` | getUpdates, inline tugmalar, xabarni tahrirlash, rasm (chek) yuborish |
+| `kurs/kontent.js` | `kurs/kontent/*.json` ni yuklab tekshiradi |
+| `kurs/kontent/placement.json` | Daraja testi: 40 savol va ball oraliqlari |
+| `kurs/kontent/bosqich1.json` | 1-bosqich: 40 dars ro'yxati; tayyorlari (`konspekt` bor) — konspekt, 12 so'z, 10 test, 5 mashq, 8 diagnostika savoli |
+
+Qoidalar:
+
+- Savol: `{ s, v: [4 variant], t: to'g'ri indeks }`. To'g'ri javob o'rni har xil bo'lsin (hammasi «B» bo'lmasin).
+- Bepul tarif: birinchi 5 dars. Pullik obunada hammasi ochiq. Tariflar va narxlar `mantiq.js` da (Google Sheets'dagi «Tariflar» bilan bir xil).
+- Mandarin: dars testida har to'g'ri javob 1 ta, faqat birinchi urinishga (`javoblar` jadvali). To'lovda 1 🍊 = 12 so'm, ko'pi bilan 50%.
+- Diagnostika: 8 savoldan 7–8 — dars o'tkaziladi, 5–6 — faqat test, 4 va kam — to'liq dars.
+- Ota-ona o'zi botga kirib, farzand kodini yuboradi va «Roziman» bosadi. Rozilik bo'lmasa voice va pullik obuna yopiq.
+- To'lov: o'quvchi chek rasmini yuboradi → `KURS_ADMIN_ID` ga tasdiqlash tugmalari bilan boradi. Faqat admin tasdiqlay oladi, ikki marta bosish obunani ikki marta qo'shmaydi.
+- Yangi dars qo'shilsa, `bosqich1.json` dagi o'sha darsga `konspekt`, `testlar`, `mashqlar`, `diagnostika` yoziladi, keyin `npm test`.
+
+Railway: repo ulanadi, Variables'ga `KURS_BOT_TOKEN`, `KURS_ADMIN_ID`, `KURS_KARTA`, `KURS_BAZA=/data/kurs.db` yoziladi va `/data` ga Volume ulanadi (aks holda qayta ishga tushganda baza o'chadi).
+
 ## Maxfiylik
 
 - `BOT_TOKEN` faqat `.env` da turadi. Uni kodga, logga yoki javoblarga chiqarmang.

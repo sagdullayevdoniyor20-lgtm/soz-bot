@@ -14,6 +14,7 @@
     "namuna": "node namuna.js",
     "admin-id": "node admin-id.js",
     "sinov": "node sinov.js",
-    "bir-marta": "node bir-marta.js"
+    "bir-marta": "node bir-marta.js",
+    "kurs": "node kurs/bot.js"
   }
 }
