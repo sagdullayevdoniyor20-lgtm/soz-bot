@@ -202,32 +202,32 @@
     {
      "s": "Alifboda neçta unli harf bor (Y siz)?",
      "v": [
-      "6",
-      "7",
       "4",
-      "5"
+      "5",
+      "6",
+      "7"
      ],
-     "t": 3
+     "t": 1
     },
     {
      "s": "\"E\" harfining nomi?",
      "v": [
       "[e]",
+      "[ai]",
       "[i:]",
-      "[ei]",
-      "[ai]"
+      "[ei]"
      ],
-     "t": 1
+     "t": 2
     },
     {
      "s": "\"W\" harfining nomi?",
      "v": [
-      "[wei]",
-      "[wu]",
       "[vi]",
-      "[ˈdʌbljuː]"
+      "[ˈdʌbljuː]",
+      "[wei]",
+      "[wu]"
      ],
-     "t": 3
+     "t": 1
     },
     {
      "s": "Alifboda M dan oldin qaysi harf keladi?",
@@ -252,29 +252,29 @@
     {
      "s": "\"I\" harfining nomi?",
      "v": [
-      "[ei]",
-      "[i:]",
+      "[i]",
       "[ai]",
-      "[i]"
+      "[ei]",
+      "[i:]"
      ],
-     "t": 2
+     "t": 1
     },
     {
      "s": "Alifboning oxirgi harfi?",
      "v": [
-      "W",
       "X",
       "Z",
-      "Y"
+      "Y",
+      "W"
      ],
-     "t": 2
+     "t": 1
     },
     {
      "s": "\"U\" harfining nomi?",
      "v": [
-      "[a]",
-      "[ju:]",
       "[yu]",
+      "[ju:]",
+      "[a]",
       "[u]"
      ],
      "t": 1
@@ -481,9 +481,9 @@
     {
      "s": "I ___ 15.",
      "v": [
-      "is",
-      "am",
       "are",
+      "am",
+      "is",
       "be"
      ],
      "t": 1
@@ -492,9 +492,9 @@
      "s": "You ___ very nice.",
      "v": [
       "are",
+      "be",
       "am",
-      "is",
-      "be"
+      "is"
      ],
      "t": 0
     },
@@ -502,68 +502,68 @@
      "s": "\"Good evening\" qaçon aytiladi?",
      "v": [
       "Xayrlaşganda",
+      "Keçqurun",
       "Ertalab",
-      "Tuşda",
-      "Keçqurun"
+      "Tuşda"
      ],
-     "t": 3
+     "t": 1
     },
     {
      "s": "___ name is Malika.",
      "v": [
-      "I",
       "Me",
-      "My",
-      "Mine"
+      "Mine",
+      "I",
+      "My"
      ],
-     "t": 2
+     "t": 3
     },
     {
      "s": "I'm = ?",
      "v": [
-      "I is",
       "I am",
-      "I has",
-      "I are"
+      "I is",
+      "I are",
+      "I has"
      ],
-     "t": 1
+     "t": 0
     },
     {
      "s": "How are you? — ___",
      "v": [
       "Nice to meet you.",
+      "I'm 16.",
       "I'm Aziz.",
-      "I'm fine.",
-      "I'm 16."
+      "I'm fine."
      ],
-     "t": 2
+     "t": 3
     },
     {
      "s": "\"Thank you\" ma'nosi?",
      "v": [
-      "Rahmat",
       "Salom",
-      "Iltimos",
-      "Keçirasiz"
+      "Rahmat",
+      "Keçirasiz",
+      "Iltimos"
      ],
-     "t": 0
+     "t": 1
     },
     {
      "s": "Qaysi gap töğri?",
      "v": [
-      "I is a student.",
-      "Me am a student.",
       "I am a student.",
+      "Me am a student.",
+      "I is a student.",
       "I are a student."
      ],
-     "t": 2
+     "t": 0
     }
    ]
   },
   {
    "n": 3,
    "hafta": 1,
-   "mavzu": "Raqamlar 1–100, yoş",
+   "mavzu": "Raqamlar 1–200, yoş",
    "grammatika": "How old are you?",
    "lugatMavzu": "Raqamlar",
    "topshiriq": "Telefon raqam va yoşingizni ayting",
@@ -760,82 +760,82 @@
     {
      "s": "14 qanday yoziladi?",
      "v": [
+      "fourteen",
       "fourty",
-      "fourten",
       "forty",
-      "fourteen"
-     ],
-     "t": 3
-    },
-    {
-     "s": "\"Eighty\" qaysi raqam?",
-     "v": [
-      "8",
-      "18",
-      "88",
-      "80"
-     ],
-     "t": 3
-    },
-    {
-     "s": "How old ___ you?",
-     "v": [
-      "are",
-      "am",
-      "do",
-      "is"
+      "fourten"
      ],
      "t": 0
     },
     {
-     "s": "11 qanday yoziladi?",
+     "s": "\"Eighty\" qaysi raqam?",
      "v": [
-      "twelve",
-      "oneteen",
-      "elevin",
-      "eleven"
-     ],
-     "t": 3
-    },
-    {
-     "s": "33 qanday yoziladi?",
-     "v": [
-      "three-thirty",
-      "thirty-three",
-      "thirdy-three",
-      "thirteen-three"
+      "88",
+      "80",
+      "18",
+      "8"
      ],
      "t": 1
     },
     {
+     "s": "How old ___ you?",
+     "v": [
+      "is",
+      "are",
+      "am",
+      "do"
+     ],
+     "t": 1
+    },
+    {
+     "s": "11 qanday yoziladi?",
+     "v": [
+      "eleven",
+      "twelve",
+      "elevin",
+      "oneteen"
+     ],
+     "t": 0
+    },
+    {
+     "s": "33 qanday yoziladi?",
+     "v": [
+      "thirdy-three",
+      "three-thirty",
+      "thirteen-three",
+      "thirty-three"
+     ],
+     "t": 3
+    },
+    {
      "s": "\"I'm twelve\" ma'nosi?",
      "v": [
-      "Soat 12",
-      "Menda 12 ta bor",
       "Men 12 yoşdaman",
-      "Men 20 yoşdaman"
+      "Men 20 yoşdaman",
+      "Soat 12",
+      "Menda 12 ta bor"
      ],
-     "t": 2
+     "t": 0
     },
     {
      "s": "90 qanday yoziladi?",
      "v": [
-      "nineteen",
       "nineten",
       "ninety",
-      "ninty"
+      "ninty",
+      "nineteen"
      ],
-     "t": 2
+     "t": 1
     },
     {
      "s": "Qaysi töğri?",
      "v": [
       "She 10 years.",
+      "She are 10.",
       "She is 10 years old.",
-      "She has 10 years.",
-      "She are 10."
+      "She has 10 years."
      ],
-     "t": 1
+     "t": 2
     }
    ]
   },
@@ -1039,82 +1039,82 @@
     {
      "s": "He ___ a cook.",
      "v": [
-      "are",
-      "am",
       "is",
-      "be"
-     ],
-     "t": 2
-    },
-    {
-     "s": "You and I ___ friends.",
-     "v": [
-      "is",
-      "are",
       "be",
-      "am"
-     ],
-     "t": 1
-    },
-    {
-     "s": "My sister ___ a nurse.",
-     "v": [
-      "is",
       "am",
-      "be",
       "are"
      ],
      "t": 0
     },
     {
-     "s": "The dogs ___ big.",
+     "s": "You and I ___ friends.",
+     "v": [
+      "be",
+      "is",
+      "are",
+      "am"
+     ],
+     "t": 2
+    },
+    {
+     "s": "My sister ___ a nurse.",
      "v": [
       "am",
       "be",
-      "is",
-      "are"
+      "are",
+      "is"
      ],
      "t": 3
+    },
+    {
+     "s": "The dogs ___ big.",
+     "v": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "t": 0
     },
     {
      "s": "She's = ?",
      "v": [
-      "She has been",
-      "She is",
       "She are",
-      "She was"
+      "She has been",
+      "She was",
+      "She is"
      ],
-     "t": 1
+     "t": 3
     },
     {
      "s": "They are ___.",
      "v": [
+      "teachers",
       "a teachers",
-      "teacher",
       "an teachers",
-      "teachers"
+      "teacher"
      ],
-     "t": 3
+     "t": 0
     },
     {
      "s": "\"Engineer\" ma'nosi?",
      "v": [
+      "muhandis",
       "fermer",
-      "şifokor",
       "haydovçi",
-      "muhandis"
+      "şifokor"
      ],
-     "t": 3
+     "t": 0
     },
     {
      "s": "I ___ a pupil.",
      "v": [
-      "be",
-      "are",
       "am",
-      "is"
+      "is",
+      "are",
+      "be"
      ],
-     "t": 2
+     "t": 0
     }
    ]
   },
@@ -1318,82 +1318,82 @@
     {
      "s": "___ they at home?",
      "v": [
-      "Do",
       "Is",
+      "Are",
       "Am",
-      "Are"
-     ],
-     "t": 3
-    },
-    {
-     "s": "She ___ from Japan. She's from China.",
-     "v": [
-      "isn't",
-      "not",
-      "aren't",
-      "is"
-     ],
-     "t": 0
-    },
-    {
-     "s": "Are you tired? — No, I ___.",
-     "v": [
-      "isn't",
-      "am not",
-      "not",
-      "aren't"
+      "Do"
      ],
      "t": 1
     },
     {
+     "s": "She ___ from Japan. She's from China.",
+     "v": [
+      "is",
+      "not",
+      "aren't",
+      "isn't"
+     ],
+     "t": 3
+    },
+    {
+     "s": "Are you tired? — No, I ___.",
+     "v": [
+      "not",
+      "aren't",
+      "am not",
+      "isn't"
+     ],
+     "t": 2
+    },
+    {
      "s": "Turkey → millat?",
      "v": [
+      "Turkeyish",
       "Turkish",
-      "Turkian",
       "Turk",
-      "Turkeyish"
+      "Turkian"
      ],
-     "t": 0
+     "t": 1
     },
     {
      "s": "Is Ali a student? — Yes, he ___.",
      "v": [
+      "am",
       "isn't",
-      "are",
       "is",
-      "am"
+      "are"
      ],
      "t": 2
     },
     {
      "s": "Qaysi söroq gap töğri?",
      "v": [
+      "Is you from Tashkent?",
       "You are from Tashkent?",
       "Are you from Tashkent?",
-      "From Tashkent you are?",
-      "Is you from Tashkent?"
-     ],
-     "t": 1
-    },
-    {
-     "s": "Russia → millat?",
-     "v": [
-      "Russish",
-      "Rus",
-      "Russian",
-      "Russe"
+      "From Tashkent you are?"
      ],
      "t": 2
     },
     {
-     "s": "We ___ not late.",
+     "s": "Russia → millat?",
      "v": [
-      "is",
-      "be",
-      "am",
-      "are"
+      "Rus",
+      "Russe",
+      "Russish",
+      "Russian"
      ],
      "t": 3
+    },
+    {
+     "s": "We ___ not late.",
+     "v": [
+      "are",
+      "am",
+      "be",
+      "is"
+     ],
+     "t": 0
     }
    ]
   },
@@ -1597,19 +1597,19 @@
     {
      "s": "___ are my friends. (yaqinda)",
      "v": [
-      "That",
+      "These",
       "This",
-      "It",
-      "These"
+      "That",
+      "It"
      ],
-     "t": 3
+     "t": 0
     },
     {
      "s": "___ is my house. (uzoqda)",
      "v": [
+      "Those",
       "These",
       "They",
-      "Those",
       "That"
      ],
      "t": 3
@@ -1617,62 +1617,62 @@
     {
      "s": "Those ___ trees.",
      "v": [
-      "is",
       "are",
       "be",
+      "is",
       "am"
      ],
-     "t": 1
+     "t": 0
     },
     {
      "s": "What are these? — They're ___.",
      "v": [
-      "an books",
       "a book",
-      "books",
-      "book"
+      "an books",
+      "book",
+      "books"
      ],
-     "t": 2
+     "t": 3
     },
     {
      "s": "\"Notebook\" ma'nosi?",
      "v": [
-      "daftar",
       "kitob",
       "sumka",
+      "daftar",
       "parta"
      ],
-     "t": 0
+     "t": 2
     },
     {
      "s": "This ___ a chair.",
      "v": [
-      "is",
+      "are",
       "be",
-      "am",
-      "are"
+      "is",
+      "am"
      ],
-     "t": 0
+     "t": 2
     },
     {
      "s": "Qaysi töğri?",
      "v": [
-      "These is pens.",
-      "These are pens.",
+      "This are pens.",
       "This pens.",
-      "This are pens."
+      "These is pens.",
+      "These are pens."
      ],
-     "t": 1
+     "t": 3
     },
     {
      "s": "\"Door\" ma'nosi?",
      "v": [
-      "devor",
-      "deraza",
       "eşik",
-      "stul"
+      "deraza",
+      "stul",
+      "devor"
      ],
-     "t": 2
+     "t": 0
     }
    ]
   },
@@ -1876,82 +1876,82 @@
     {
      "s": "___ egg",
      "v": [
-      "—",
-      "a",
+      "two",
       "an",
+      "a",
+      "—"
+     ],
+     "t": 1
+    },
+    {
+     "s": "___ uniform",
+     "v": [
+      "—",
+      "an",
+      "a",
       "two"
      ],
      "t": 2
     },
     {
-     "s": "___ uniform",
+     "s": "___ orange",
      "v": [
-      "a",
-      "two",
       "an",
+      "two",
+      "a",
       "—"
      ],
      "t": 0
     },
     {
-     "s": "___ orange",
-     "v": [
-      "—",
-      "an",
-      "a",
-      "two"
-     ],
-     "t": 1
-    },
-    {
      "s": "Please close ___ door. (aniq eşik)",
      "v": [
+      "an",
       "—",
-      "a",
       "the",
-      "an"
+      "a"
      ],
      "t": 2
     },
     {
      "s": "___ dog",
      "v": [
-      "two",
       "—",
+      "an",
       "a",
-      "an"
+      "two"
      ],
      "t": 2
     },
     {
      "s": "I live in ___ big house.",
      "v": [
+      "—",
       "a",
-      "two",
       "an",
+      "two"
+     ],
+     "t": 1
+    },
+    {
+     "s": "___ moon",
+     "v": [
+      "The",
+      "A",
+      "An",
       "—"
      ],
      "t": 0
     },
     {
-     "s": "___ moon",
-     "v": [
-      "—",
-      "An",
-      "A",
-      "The"
-     ],
-     "t": 3
-    },
-    {
      "s": "___ elephant",
      "v": [
-      "an",
       "two",
+      "a",
       "—",
-      "a"
+      "an"
      ],
-     "t": 0
+     "t": 3
     }
    ]
   },
@@ -2155,9 +2155,9 @@
     {
      "s": "cat → ?",
      "v": [
-      "cates",
-      "cats",
       "cat",
+      "cats",
+      "cates",
       "caties"
      ],
      "t": 1
@@ -2165,72 +2165,72 @@
     {
      "s": "woman → ?",
      "v": [
-      "womanes",
       "womans",
       "womens",
-      "women"
-     ],
-     "t": 3
-    },
-    {
-     "s": "city → ?",
-     "v": [
-      "cityes",
-      "citis",
-      "cities",
-      "citys"
+      "women",
+      "womanes"
      ],
      "t": 2
     },
     {
+     "s": "city → ?",
+     "v": [
+      "cities",
+      "cityes",
+      "citys",
+      "citis"
+     ],
+     "t": 0
+    },
+    {
      "s": "watch → ?",
      "v": [
-      "watchs",
-      "watches",
       "watchies",
-      "watch"
+      "watch",
+      "watches",
+      "watchs"
      ],
-     "t": 1
+     "t": 2
     },
     {
      "s": "fish → ? (odatda)",
      "v": [
-      "fishies",
+      "fishen",
       "fishs",
       "fish",
-      "fishen"
+      "fishies"
      ],
      "t": 2
     },
     {
      "s": "Qaysi töğri?",
      "v": [
-      "two children",
+      "two child",
       "two childrens",
-      "two childs",
-      "two child"
+      "two children",
+      "two childs"
      ],
-     "t": 0
+     "t": 2
     },
     {
      "s": "key → ?",
      "v": [
       "keys",
-      "keyes",
       "keies",
-      "kies"
+      "kies",
+      "keyes"
      ],
      "t": 0
     },
     {
      "s": "Qaysi töğri?",
      "v": [
-      "three foots",
-      "three foot",
       "three feets",
-      "three feet"
+      "three feet",
+      "three foots",
+      "three foot"
      ],
-     "t": 3
+     "t": 1
     }
    ]
   },
@@ -2435,81 +2435,81 @@
      "s": "___ name is Bobur. (u — erkak)",
      "v": [
       "Her",
-      "Its",
       "His",
-      "He"
+      "He",
+      "Its"
      ],
-     "t": 2
+     "t": 1
     },
     {
      "s": "I love ___ family.",
      "v": [
-      "I",
       "mine",
       "my",
+      "I",
       "me"
      ],
-     "t": 2
+     "t": 1
     },
     {
      "s": "This is ___ room. (biz)",
      "v": [
       "we",
       "ours",
-      "us",
-      "our"
+      "our",
+      "us"
      ],
-     "t": 3
+     "t": 2
     },
     {
      "s": "The cat likes ___ bed.",
      "v": [
-      "its",
-      "it's",
       "his",
-      "her"
+      "her",
+      "its",
+      "it's"
      ],
-     "t": 0
+     "t": 2
     },
     {
      "s": "My mother's sister = ?",
      "v": [
-      "amaki (uncle)",
-      "amma / xola (aunt)",
+      "buvi",
       "opa",
-      "buvi"
+      "amaki (uncle)",
+      "amma / xola (aunt)"
      ],
-     "t": 1
+     "t": 3
     },
     {
      "s": "This is my ___ bag.",
      "v": [
-      "sister",
-      "sisters'",
       "sisters",
-      "sister's"
+      "sister's",
+      "sisters'",
+      "sister"
      ],
-     "t": 3
+     "t": 1
     },
     {
      "s": "Malika and ___ friends (u — ayol)",
      "v": [
-      "her",
       "his",
-      "its",
-      "she"
+      "she",
+      "her",
+      "its"
      ],
-     "t": 0
+     "t": 2
     },
     {
      "s": "\"Parents\" ma'nosi?",
      "v": [
-      "qarindoşlar",
-      "aka-uka",
       "bolalar",
-      "ota-ona"
+      "ota-ona",
+      "qarindoşlar",
+      "aka-uka"
      ],
-     "t": 3
+     "t": 1
     }
    ]
   },
@@ -2723,72 +2723,72 @@
     {
      "s": "Qaysi töğri?",
      "v": [
+      "a news car",
       "new a car",
       "a new car",
-      "a news car",
       "a car new"
      ],
-     "t": 1
+     "t": 2
     },
     {
      "s": "\"Small\" ning qarama-qarşisi?",
      "v": [
-      "old",
-      "hot",
       "big",
-      "new"
-     ],
-     "t": 2
-    },
-    {
-     "s": "Snow is ___.",
-     "v": [
-      "black",
-      "red",
-      "white",
-      "green"
-     ],
-     "t": 2
-    },
-    {
-     "s": "Qaysi töğri?",
-     "v": [
-      "The apples are red.",
-      "The apples red are.",
-      "The red are apples.",
-      "The apples are reds."
+      "new",
+      "hot",
+      "old"
      ],
      "t": 0
     },
     {
+     "s": "Snow is ___.",
+     "v": [
+      "white",
+      "red",
+      "green",
+      "black"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Qaysi töğri?",
+     "v": [
+      "The apples are reds.",
+      "The apples red are.",
+      "The apples are red.",
+      "The red are apples."
+     ],
+     "t": 2
+    },
+    {
      "s": "\"Cold\" ma'nosi?",
      "v": [
-      "issiq",
-      "katta",
+      "sovuq",
       "yangi",
-      "sovuq"
+      "katta",
+      "issiq"
      ],
-     "t": 3
+     "t": 0
     },
     {
      "s": "an ___ house",
      "v": [
-      "new",
       "big",
-      "old",
-      "small"
+      "new",
+      "small",
+      "old"
      ],
-     "t": 2
+     "t": 3
     },
     {
      "s": "My phone is ___. (eski)",
      "v": [
       "big",
-      "new",
       "old",
+      "new",
       "red"
      ],
-     "t": 2
+     "t": 1
     }
    ]
   },
@@ -3003,8 +3003,8 @@
      "s": "There ___ two cats in the garden.",
      "v": [
       "am",
-      "is",
       "be",
+      "is",
       "are"
      ],
      "t": 3
@@ -3012,9 +3012,9 @@
     {
      "s": "___ there any books on the desk?",
      "v": [
-      "Do",
-      "Is",
       "Does",
+      "Is",
+      "Do",
       "Are"
      ],
      "t": 3
@@ -3022,52 +3022,52 @@
     {
      "s": "Is there a hall? — No, there ___.",
      "v": [
-      "isn't",
       "aren't",
-      "don't",
-      "not"
-     ],
-     "t": 0
-    },
-    {
-     "s": "\"Wall\" ma'nosi?",
-     "v": [
-      "eşik",
-      "devor",
-      "tom",
-      "pol"
+      "isn't",
+      "not",
+      "don't"
      ],
      "t": 1
     },
     {
+     "s": "\"Wall\" ma'nosi?",
+     "v": [
+      "devor",
+      "eşik",
+      "pol",
+      "tom"
+     ],
+     "t": 0
+    },
+    {
      "s": "There ___ any trees in the street. (inkor)",
      "v": [
+      "don't",
       "not",
-      "isn't",
       "aren't",
-      "don't"
+      "isn't"
      ],
      "t": 2
     },
     {
      "s": "Qaysi gap töğri?",
      "v": [
-      "Is there a garage?",
-      "Is there garages?",
       "There a garage is?",
-      "Are there a garage?"
+      "Are there a garage?",
+      "Is there garages?",
+      "Is there a garage?"
      ],
-     "t": 0
+     "t": 3
     },
     {
      "s": "\"Stairs\" ma'nosi?",
      "v": [
       "garaj",
       "devor",
-      "balkon",
-      "zinapoya"
+      "zinapoya",
+      "balkon"
      ],
-     "t": 3
+     "t": 2
     }
    ]
   },
@@ -3271,12 +3271,12 @@
     {
      "s": "The ball is ___ the box. (ustida)",
      "v": [
-      "on",
       "under",
+      "between",
       "in",
-      "between"
+      "on"
      ],
-     "t": 0
+     "t": 3
     },
     {
      "s": "The dog is ___ the car. (ostida)",
@@ -3291,9 +3291,9 @@
     {
      "s": "My bag is ___ the chair. (yonida)",
      "v": [
-      "in",
       "on",
       "between",
+      "in",
       "next to"
      ],
      "t": 3
@@ -3301,52 +3301,52 @@
     {
      "s": "The shop is ___ the bank and the café.",
      "v": [
-      "on",
-      "next",
+      "between",
       "behind",
-      "between"
+      "next",
+      "on"
      ],
-     "t": 3
+     "t": 0
     },
     {
      "s": "\"Carpet\" ma'nosi?",
      "v": [
-      "gilam",
       "javon",
       "plita",
-      "parda"
+      "parda",
+      "gilam"
      ],
-     "t": 0
+     "t": 3
     },
     {
      "s": "The milk is ___ the fridge.",
      "v": [
-      "in",
+      "under",
       "on",
       "between",
-      "under"
+      "in"
      ],
-     "t": 0
+     "t": 3
     },
     {
      "s": "Where is the cat? — It's ___ the door. (orqasida)",
      "v": [
       "behind",
-      "on",
+      "in front of",
       "between",
-      "in front of"
+      "on"
      ],
      "t": 0
     },
     {
      "s": "\"Curtain\" ma'nosi?",
      "v": [
+      "javon",
       "közgu",
-      "parda",
       "gilam",
-      "javon"
+      "parda"
      ],
-     "t": 1
+     "t": 3
     }
    ]
   },
@@ -3550,82 +3550,82 @@
     {
      "s": "We ___ got a big house.",
      "v": [
-      "have",
-      "is",
-      "has",
-      "are"
-     ],
-     "t": 0
-    },
-    {
-     "s": "It ___ got four legs.",
-     "v": [
       "has",
       "have",
       "are",
       "is"
      ],
-     "t": 0
+     "t": 1
     },
     {
-     "s": "___ she got a brother?",
+     "s": "It ___ got four legs.",
      "v": [
-      "Have",
-      "Is",
-      "Does",
-      "Has"
+      "is",
+      "are",
+      "have",
+      "has"
      ],
      "t": 3
     },
     {
+     "s": "___ she got a brother?",
+     "v": [
+      "Has",
+      "Does",
+      "Have",
+      "Is"
+     ],
+     "t": 0
+    },
+    {
      "s": "Have you got a cat? — Yes, I ___.",
      "v": [
-      "has",
+      "am",
       "do",
-      "have",
-      "am"
+      "has",
+      "have"
      ],
-     "t": 2
+     "t": 3
     },
     {
      "s": "\"Mouth\" ma'nosi?",
      "v": [
       "oğiz",
-      "burun",
       "quloq",
-      "köz"
+      "köz",
+      "burun"
      ],
      "t": 0
     },
     {
      "s": "He ___ got a car. (inkor)",
      "v": [
-      "hasn't",
-      "don't",
       "haven't",
-      "isn't"
+      "don't",
+      "isn't",
+      "hasn't"
      ],
-     "t": 0
+     "t": 3
     },
     {
      "s": "\"Leg\" ma'nosi?",
      "v": [
-      "bosh",
-      "qöl",
+      "soç",
       "oyoq",
-      "soç"
+      "qöl",
+      "bosh"
      ],
-     "t": 2
+     "t": 1
     },
     {
      "s": "Qaysi gap töğri?",
      "v": [
-      "I've got two sister.",
       "I has got two sisters.",
-      "I got have two sisters.",
-      "I've got two sisters."
+      "I've got two sisters.",
+      "I've got two sister.",
+      "I got have two sisters."
      ],
-     "t": 3
+     "t": 1
     }
    ]
   },
@@ -3830,38 +3830,38 @@
      "s": "He ___ run fast.",
      "v": [
       "can to",
-      "cans",
+      "can",
       "is can",
-      "can"
+      "cans"
      ],
-     "t": 3
+     "t": 1
     },
     {
      "s": "I ___ sing. (ololmayman)",
      "v": [
-      "can't",
-      "don't",
+      "not can",
       "am not",
-      "not can"
+      "can't",
+      "don't"
      ],
-     "t": 0
+     "t": 2
     },
     {
      "s": "___ your mother cook plov?",
      "v": [
-      "Does can",
-      "Is",
       "Can",
-      "Cans"
+      "Is",
+      "Cans",
+      "Does can"
      ],
-     "t": 2
+     "t": 0
     },
     {
      "s": "Can you swim? — No, I ___.",
      "v": [
       "not",
-      "don't",
       "am not",
+      "don't",
       "can't"
      ],
      "t": 3
@@ -3869,20 +3869,20 @@
     {
      "s": "\"Climb\" ma'nosi?",
      "v": [
+      "haydamoq",
       "suzmoq",
-      "sakramoq",
       "tirmaşmoq",
-      "haydamoq"
+      "sakramoq"
      ],
      "t": 2
     },
     {
      "s": "Qaysi gap töğri?",
      "v": [
-      "They cans play tennis.",
       "They can playing tennis.",
+      "They can plays tennis.",
       "They can play tennis.",
-      "They can plays tennis."
+      "They cans play tennis."
      ],
      "t": 2
     },
@@ -3891,18 +3891,18 @@
      "v": [
       "gapirmoq",
       "yugurmoq",
-      "qöşiq aytmoq",
-      "raqs tuşmoq"
+      "raqs tuşmoq",
+      "qöşiq aytmoq"
      ],
-     "t": 2
+     "t": 3
     },
     {
      "s": "Can she drive? — Yes, she ___.",
      "v": [
-      "is",
+      "does",
       "cans",
       "can",
-      "does"
+      "is"
      ],
      "t": 2
     }
@@ -4108,49 +4108,49 @@
     {
      "s": "___ the window, please.",
      "v": [
+      "To open",
       "Opens",
       "Open",
-      "Opening",
-      "To open"
+      "Opening"
      ],
-     "t": 1
+     "t": 2
     },
     {
      "s": "___ shout!",
      "v": [
       "Doesn't",
-      "No",
       "Not",
-      "Don't"
+      "Don't",
+      "No"
      ],
-     "t": 3
+     "t": 2
     },
     {
      "s": "___ play football!",
      "v": [
       "We",
       "Let",
-      "Lets",
-      "Let's"
+      "Let's",
+      "Lets"
      ],
-     "t": 3
+     "t": 2
     },
     {
      "s": "\"Write\" ma'nosi?",
      "v": [
-      "öqimoq",
-      "qaramoq",
       "tinglamoq",
-      "yozmoq"
+      "yozmoq",
+      "qaramoq",
+      "öqimoq"
      ],
-     "t": 3
+     "t": 1
     },
     {
      "s": "Please ___ me.",
      "v": [
       "help",
-      "helping",
       "helps",
+      "helping",
       "to help"
      ],
      "t": 0
@@ -4160,30 +4160,30 @@
      "v": [
       "No open the door.",
       "Not open the door.",
-      "Don't open the door.",
-      "Doesn't open the door."
+      "Doesn't open the door.",
+      "Don't open the door."
      ],
-     "t": 2
+     "t": 3
     },
     {
      "s": "\"Come\" ma'nosi?",
      "v": [
-      "kelmoq",
+      "ötirmoq",
       "bormoq",
-      "töxtamoq",
-      "ötirmoq"
+      "kelmoq",
+      "töxtamoq"
      ],
-     "t": 0
+     "t": 2
     },
     {
      "s": "___ quiet, please.",
      "v": [
+      "Be",
       "Are",
       "Is",
-      "Being",
-      "Be"
+      "Being"
      ],
-     "t": 3
+     "t": 0
     }
    ]
   },
@@ -4388,38 +4388,38 @@
      "s": "He ___ in a shop.",
      "v": [
       "is work",
+      "works",
       "working",
-      "work",
-      "works"
+      "work"
      ],
-     "t": 3
+     "t": 1
     },
     {
      "s": "I ___ my teeth every morning.",
      "v": [
-      "brush",
-      "brushes",
       "am brush",
-      "brushing"
+      "brushing",
+      "brushes",
+      "brush"
      ],
-     "t": 0
+     "t": 3
     },
     {
      "s": "She ___ home at 5.",
      "v": [
-      "is come",
+      "comes",
       "come",
-      "coming",
-      "comes"
+      "is come",
+      "coming"
      ],
-     "t": 3
+     "t": 0
     },
     {
      "s": "The baby ___ a lot.",
      "v": [
       "crying",
-      "cry",
       "crys",
+      "cry",
       "cries"
      ],
      "t": 3
@@ -4427,12 +4427,12 @@
     {
      "s": "My sister ___ the dishes.",
      "v": [
-      "washs",
+      "wash",
       "washing",
-      "washes",
-      "wash"
+      "washs",
+      "washes"
      ],
-     "t": 2
+     "t": 3
     },
     {
      "s": "\"Wake up\" ma'nosi?",
@@ -4447,9 +4447,9 @@
     {
      "s": "We ___ to school on foot.",
      "v": [
+      "goes",
       "going",
       "gos",
-      "goes",
       "go"
      ],
      "t": 3
@@ -4457,12 +4457,12 @@
     {
      "s": "Qaysi gap töğri?",
      "v": [
+      "Ali doing his homework.",
       "Ali do his homework.",
       "Ali does his homework.",
-      "Ali dos his homework.",
-      "Ali doing his homework."
+      "Ali dos his homework."
      ],
-     "t": 1
+     "t": 2
     }
    ]
   },
@@ -4666,9 +4666,9 @@
     {
      "s": "We ___ watch TV in the morning.",
      "v": [
-      "not",
-      "doesn't",
       "aren't",
+      "doesn't",
+      "not",
       "don't"
      ],
      "t": 3
@@ -4676,72 +4676,72 @@
     {
      "s": "My cat ___ like water.",
      "v": [
-      "don't",
-      "doesn't",
       "isn't",
-      "not"
+      "don't",
+      "not",
+      "doesn't"
      ],
-     "t": 1
+     "t": 3
     },
     {
      "s": "___ your sister play the piano?",
      "v": [
-      "Does",
-      "Has",
+      "Is",
       "Do",
-      "Is"
+      "Does",
+      "Has"
      ],
-     "t": 0
+     "t": 2
     },
     {
      "s": "Do you like pizza? — No, I ___.",
      "v": [
       "am not",
-      "don't",
       "doesn't",
+      "don't",
       "not"
      ],
-     "t": 1
+     "t": 2
     },
     {
      "s": "Qaysi gap töğri?",
      "v": [
-      "Does he live here?",
-      "Does he lives here?",
       "Do he live here?",
-      "Is he live here?"
+      "Does he lives here?",
+      "Is he live here?",
+      "Does he live here?"
      ],
-     "t": 0
+     "t": 3
     },
     {
      "s": "\"Need\" ma'nosi?",
      "v": [
+      "bilmoq",
       "kerak bölmoq",
       "sotmoq",
-      "bilmoq",
       "xohlamoq"
      ],
-     "t": 0
+     "t": 1
     },
     {
      "s": "What ___ you want?",
      "v": [
+      "does",
       "is",
-      "are",
       "do",
-      "does"
+      "are"
      ],
      "t": 2
     },
     {
      "s": "\"Sell\" ma'nosi?",
      "v": [
-      "sotmoq",
-      "sotib olmoq",
+      "yemoq",
       "içmoq",
-      "yemoq"
+      "sotmoq",
+      "sotib olmoq"
      ],
-     "t": 0
+     "t": 2
     }
    ]
   },
@@ -4946,51 +4946,51 @@
      "s": "10:00 = ?",
      "v": [
       "ten quarter",
-      "half ten past",
       "ten o'clock",
-      "ten half"
+      "ten half",
+      "half ten past"
      ],
-     "t": 2
+     "t": 1
     },
     {
      "s": "5:30 = ?",
      "v": [
-      "quarter past five",
       "half past five",
       "half to five",
+      "quarter past five",
       "five half to"
      ],
-     "t": 1
+     "t": 0
     },
     {
      "s": "3:15 = ?",
      "v": [
-      "half past three",
+      "quarter to three",
       "three quarter",
-      "quarter past three",
-      "quarter to three"
-     ],
-     "t": 2
-    },
-    {
-     "s": "I go to bed ___ 10 o'clock.",
-     "v": [
-      "in",
-      "on",
-      "to",
-      "at"
+      "half past three",
+      "quarter past three"
      ],
      "t": 3
     },
     {
-     "s": "She runs ___ the morning.",
+     "s": "I go to bed ___ 10 o'clock.",
      "v": [
-      "at",
-      "in",
       "on",
-      "to"
+      "at",
+      "to",
+      "in"
      ],
      "t": 1
+    },
+    {
+     "s": "She runs ___ the morning.",
+     "v": [
+      "on",
+      "at",
+      "in",
+      "to"
+     ],
+     "t": 2
     },
     {
      "s": "7:45 = ?",
@@ -5005,22 +5005,22 @@
     {
      "s": "\"Late\" ma'nosi?",
      "v": [
-      "erta",
-      "daqiqa",
       "keç",
-      "yarim"
+      "daqiqa",
+      "yarim",
+      "erta"
      ],
-     "t": 2
+     "t": 0
     },
     {
      "s": "\"It's twenty to six\" — soat neçi?",
      "v": [
-      "5:40",
-      "6:40",
       "5:20",
+      "6:40",
+      "5:40",
       "6:20"
      ],
-     "t": 0
+     "t": 2
     }
    ]
   },
@@ -5224,79 +5224,79 @@
     {
      "s": "\"Always\" ma'nosi?",
      "v": [
-      "doim",
-      "kamdan-kam",
       "heç qaçon",
-      "ba'zan"
+      "kamdan-kam",
+      "ba'zan",
+      "doim"
      ],
-     "t": 0
+     "t": 3
     },
     {
      "s": "Qaysi gap töğri?",
      "v": [
-      "I never eat fast food.",
-      "I never eats fast food.",
       "I eat never fast food.",
-      "Never I eat fast food."
+      "I never eat fast food.",
+      "Never I eat fast food.",
+      "I never eats fast food."
      ],
-     "t": 0
+     "t": 1
     },
     {
      "s": "Qaysi gap töğri?",
      "v": [
-      "They usually are happy.",
       "They usually is happy.",
+      "Usually they is happy.",
       "They are usually happy.",
-      "Usually they is happy."
+      "They usually are happy."
      ],
      "t": 2
     },
     {
      "s": "\"Once a week\" ma'nosi?",
      "v": [
-      "kuniga bir marta",
       "haftasiga bir marta",
+      "kuniga bir marta",
       "oyiga bir marta",
       "haftasiga ikki marta"
      ],
-     "t": 1
+     "t": 0
     },
     {
      "s": "___ do you read books?",
      "v": [
       "When often",
-      "How much",
       "How often",
+      "How much",
       "What often"
      ],
-     "t": 2
+     "t": 1
     },
     {
      "s": "\"Usually\" ma'nosi?",
      "v": [
-      "heç qaçon",
-      "ba'zan",
       "odatda",
-      "doim"
+      "doim",
+      "heç qaçon",
+      "ba'zan"
      ],
-     "t": 2
+     "t": 0
     },
     {
      "s": "She ___ goes to the gym. (tez-tez)",
      "v": [
+      "often",
       "never",
       "once",
-      "often",
       "rarely"
      ],
-     "t": 2
+     "t": 0
     },
     {
      "s": "\"Weekend\" ma'nosi?",
      "v": [
-      "hafta kunlari",
-      "bayram",
       "kinoteatr",
+      "bayram",
+      "hafta kunlari",
       "dam oliş kunlari"
      ],
      "t": 3
@@ -5503,79 +5503,79 @@
     {
      "s": "I visit my grandma ___ Sunday.",
      "v": [
-      "at",
-      "in",
-      "on",
-      "to"
-     ],
-     "t": 2
-    },
-    {
-     "s": "School starts ___ September.",
-     "v": [
-      "at",
-      "in",
-      "on",
-      "to"
-     ],
-     "t": 1
-    },
-    {
-     "s": "I wake up ___ 6 o'clock.",
-     "v": [
       "on",
       "at",
       "in",
-      "to"
-     ],
-     "t": 1
-    },
-    {
-     "s": "It's cold ___ January.",
-     "v": [
-      "to",
-      "in",
-      "at",
-      "on"
-     ],
-     "t": 1
-    },
-    {
-     "s": "\"Wednesday\" ma'nosi?",
-     "v": [
-      "juma",
-      "çorşanba",
-      "seşanba",
-      "payşanba"
-     ],
-     "t": 1
-    },
-    {
-     "s": "Flowers grow ___ spring.",
-     "v": [
-      "in",
-      "at",
-      "on",
       "to"
      ],
      "t": 0
     },
     {
-     "s": "Friday dan oldin qaysi kun keladi?",
+     "s": "School starts ___ September.",
      "v": [
-      "Tuesday",
-      "Saturday",
-      "Thursday",
-      "Monday"
+      "to",
+      "on",
+      "at",
+      "in"
+     ],
+     "t": 3
+    },
+    {
+     "s": "I wake up ___ 6 o'clock.",
+     "v": [
+      "to",
+      "on",
+      "in",
+      "at"
+     ],
+     "t": 3
+    },
+    {
+     "s": "It's cold ___ January.",
+     "v": [
+      "to",
+      "on",
+      "at",
+      "in"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Wednesday\" ma'nosi?",
+     "v": [
+      "çorşanba",
+      "seşanba",
+      "payşanba",
+      "juma"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Flowers grow ___ spring.",
+     "v": [
+      "on",
+      "at",
+      "in",
+      "to"
      ],
      "t": 2
     },
     {
+     "s": "Friday dan oldin qaysi kun keladi?",
+     "v": [
+      "Saturday",
+      "Tuesday",
+      "Monday",
+      "Thursday"
+     ],
+     "t": 3
+    },
+    {
      "s": "\"Summer\" ma'nosi?",
      "v": [
+      "qiş",
       "bahor",
       "kuz",
-      "qiş",
       "yoz"
      ],
      "t": 3
@@ -5589,7 +5589,277 @@
    "grammatika": "countable / uncountable",
    "lugatMavzu": "Ovqat",
    "topshiriq": "Nonuştangizni tasvirlang",
-   "kalit": "countable / uncountable — özbek tilida"
+   "kalit": "countable / uncountable — özbek tilida",
+   "konspekt": {
+    "qoida": "Sanaladigan otlar bitta, ikkita deb sanaladi: a banana, two potatoes. Sanalmaydigan otlar (suv, sut, non, guruç, şakar) köplik olmaydi va a/an bilan kelmaydi: water (\"a water\" yoki \"waters\" emas). Ular idiş yoki bölak bilan sanaladi: a glass of water, a cup of tea, a piece of cheese.",
+    "misollar": [
+     "I eat a banana every day.",
+     "I drink milk in the morning.",
+     "Can I have a glass of water?",
+     "We need two potatoes and rice."
+    ],
+    "lugat": [
+     [
+      "bread",
+      "non"
+     ],
+     [
+      "water",
+      "suv"
+     ],
+     [
+      "milk",
+      "sut"
+     ],
+     [
+      "rice",
+      "guruç"
+     ],
+     [
+      "meat",
+      "göşt"
+     ],
+     [
+      "cheese",
+      "pişloq"
+     ],
+     [
+      "sugar",
+      "şakar"
+     ],
+     [
+      "salt",
+      "tuz"
+     ],
+     [
+      "tea",
+      "çoy"
+     ],
+     [
+      "juice",
+      "şarbat"
+     ],
+     [
+      "banana",
+      "banan"
+     ],
+     [
+      "potato",
+      "kartoşka"
+     ]
+    ]
+   },
+   "testlar": [
+    {
+     "s": "Qaysi söz sanalmaydi?",
+     "v": [
+      "apple",
+      "potato",
+      "water",
+      "banana"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Give me ___ cup of tea, please.",
+     "v": [
+      "a",
+      "an",
+      "two",
+      "some cups"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "I drink milk every day.",
+      "I drink an milk every day.",
+      "I drink milks every day.",
+      "I drink a milk every day."
+     ],
+     "t": 0
+    },
+    {
+     "s": "two ___",
+     "v": [
+      "banana",
+      "bananaes",
+      "bananies",
+      "bananas"
+     ],
+     "t": 3
+    },
+    {
+     "s": "a ___ of water",
+     "v": [
+      "slice",
+      "piece",
+      "bar",
+      "glass"
+     ],
+     "t": 3
+    },
+    {
+     "s": "a ___ of cheese",
+     "v": [
+      "cup",
+      "bottle",
+      "glass",
+      "piece"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Rice\" ma'nosi?",
+     "v": [
+      "tuz",
+      "non",
+      "göşt",
+      "guruç"
+     ],
+     "t": 3
+    },
+    {
+     "s": "Qaysi söz sanaladi?",
+     "v": [
+      "salt",
+      "sugar",
+      "water",
+      "potato"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Bread\" ma'nosi?",
+     "v": [
+      "non",
+      "sut",
+      "şakar",
+      "pişloq"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Qaysi töğri?",
+     "v": [
+      "three potatoies",
+      "three potatoes",
+      "three potatos",
+      "three potato"
+     ],
+     "t": 1
+    }
+   ],
+   "mashqlar": [
+    {
+     "tur": "Sanaladimi?",
+     "topshiriq": "bread, egg, water, banana — qaysilari sanaladi?",
+     "javob": "egg, banana"
+    },
+    {
+     "tur": "Böşliq",
+     "topshiriq": "a ___ of tea, a ___ of water",
+     "javob": "cup, glass"
+    },
+    {
+     "tur": "Xatoni topiş",
+     "topshiriq": "I want a bread.",
+     "javob": "I want bread. / I want a piece of bread."
+    },
+    {
+     "tur": "Köplik",
+     "topshiriq": "potato, tomato",
+     "javob": "potatoes, tomatoes"
+    },
+    {
+     "tur": "Writing",
+     "topshiriq": "Nonuştangizni 4 gapda tasvirlang.",
+     "javob": "Örnak: I eat bread and cheese. I drink a cup of tea..."
+    }
+   ],
+   "diagnostika": [
+    {
+     "s": "Qaysi söz sanalmaydi?",
+     "v": [
+      "apple",
+      "banana",
+      "egg",
+      "sugar"
+     ],
+     "t": 3
+    },
+    {
+     "s": "a ___ of tea",
+     "v": [
+      "cup",
+      "bar",
+      "piece",
+      "slice"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "Rices are good for you.",
+      "Rice is good for you.",
+      "A rice is good for you.",
+      "An rice is good for you."
+     ],
+     "t": 1
+    },
+    {
+     "s": "\"Meat\" ma'nosi?",
+     "v": [
+      "sut",
+      "göşt",
+      "non",
+      "baliq"
+     ],
+     "t": 1
+    },
+    {
+     "s": "a bottle of ___",
+     "v": [
+      "egg",
+      "juice",
+      "potato",
+      "banana"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "I have two eggs.",
+      "I have two egges.",
+      "I have a two eggs.",
+      "I have two egg."
+     ],
+     "t": 0
+    },
+    {
+     "s": "\"Salt\" ma'nosi?",
+     "v": [
+      "yoğ",
+      "un",
+      "tuz",
+      "şakar"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Qaysi söz sanaladi?",
+     "v": [
+      "milk",
+      "salt",
+      "cheese",
+      "banana"
+     ],
+     "t": 3
+    }
+   ]
   },
   {
    "n": 22,
@@ -5598,7 +5868,277 @@
    "grammatika": "some / any",
    "lugatMavzu": "Mahsulotlar",
    "topshiriq": "Xarid röyxati tuzing",
-   "kalit": "some / any — özbek tilida"
+   "kalit": "some / any — özbek tilida",
+   "konspekt": {
+    "qoida": "Some — biroz, bir neçta. Darak gapda işlatiladi: There is some bread. Any — inkor va söroq gaplarda: There isn't any milk. Are there any eggs? Ikkalasi köplikdagi sanaladigan va sanalmaydigan otlar bilan keladi. Iltimos qilganda söroq bölsa ham some: Can I have some water?",
+    "misollar": [
+     "There is some bread on the table.",
+     "We need some tomatoes.",
+     "There isn't any milk.",
+     "Are there any onions?"
+    ],
+    "lugat": [
+     [
+      "shop",
+      "dökon"
+     ],
+     [
+      "market",
+      "bozor"
+     ],
+     [
+      "bottle",
+      "şişa"
+     ],
+     [
+      "packet",
+      "paket"
+     ],
+     [
+      "kilo",
+      "kilogramm"
+     ],
+     [
+      "loaf",
+      "buxanka (bitta non)"
+     ],
+     [
+      "tomato",
+      "pomidor"
+     ],
+     [
+      "onion",
+      "piyoz"
+     ],
+     [
+      "carrot",
+      "sabzi"
+     ],
+     [
+      "oil",
+      "yoğ"
+     ],
+     [
+      "flour",
+      "un"
+     ],
+     [
+      "basket",
+      "savat"
+     ]
+    ]
+   },
+   "testlar": [
+    {
+     "s": "There is ___ cheese in the fridge.",
+     "v": [
+      "many",
+      "some",
+      "any",
+      "a"
+     ],
+     "t": 1
+    },
+    {
+     "s": "There aren't ___ eggs.",
+     "v": [
+      "any",
+      "a",
+      "some",
+      "an"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Are there ___ carrots?",
+     "v": [
+      "any",
+      "some",
+      "an",
+      "a"
+     ],
+     "t": 0
+    },
+    {
+     "s": "I need ___ flour for the cake.",
+     "v": [
+      "an",
+      "any",
+      "some",
+      "a"
+     ],
+     "t": 2
+    },
+    {
+     "s": "We haven't got ___ oil.",
+     "v": [
+      "some",
+      "an",
+      "any",
+      "a"
+     ],
+     "t": 2
+    },
+    {
+     "s": "\"Onion\" ma'nosi?",
+     "v": [
+      "pomidor",
+      "kartoşka",
+      "sabzi",
+      "piyoz"
+     ],
+     "t": 3
+    },
+    {
+     "s": "Can I have ___ water, please?",
+     "v": [
+      "a",
+      "an",
+      "any",
+      "some"
+     ],
+     "t": 3
+    },
+    {
+     "s": "a ___ of oil",
+     "v": [
+      "piece",
+      "bottle",
+      "slice",
+      "loaf"
+     ],
+     "t": 1
+    },
+    {
+     "s": "a ___ of bread",
+     "v": [
+      "bottle",
+      "glass",
+      "cup",
+      "loaf"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Basket\" ma'nosi?",
+     "v": [
+      "şişa",
+      "savat",
+      "dökon",
+      "bozor"
+     ],
+     "t": 1
+    }
+   ],
+   "mashqlar": [
+    {
+     "tur": "Böşliq",
+     "topshiriq": "There is ___ juice. There isn't ___ tea.",
+     "javob": "some, any"
+    },
+    {
+     "tur": "Söroq",
+     "topshiriq": "There are some onions. → söroq qiling.",
+     "javob": "Are there any onions?"
+    },
+    {
+     "tur": "Xatoni topiş",
+     "topshiriq": "There aren't some apples.",
+     "javob": "There aren't any apples."
+    },
+    {
+     "tur": "Tarjima",
+     "topshiriq": "Bizga biroz guruç kerak.",
+     "javob": "We need some rice."
+    },
+    {
+     "tur": "Writing",
+     "topshiriq": "Bozor uçun 5 ta narsadan iborat xarid röyxatini tuzing.",
+     "javob": "Örnak: some tomatoes, a loaf of bread, a bottle of oil..."
+    }
+   ],
+   "diagnostika": [
+    {
+     "s": "I've got ___ sugar.",
+     "v": [
+      "a",
+      "any",
+      "some",
+      "an"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Is there ___ salt?",
+     "v": [
+      "some",
+      "a",
+      "any",
+      "an"
+     ],
+     "t": 2
+    },
+    {
+     "s": "She doesn't want ___ tea.",
+     "v": [
+      "any",
+      "some",
+      "an",
+      "a"
+     ],
+     "t": 0
+    },
+    {
+     "s": "There are ___ tomatoes on the table.",
+     "v": [
+      "an",
+      "a",
+      "some",
+      "any"
+     ],
+     "t": 2
+    },
+    {
+     "s": "\"Carrot\" ma'nosi?",
+     "v": [
+      "un",
+      "sabzi",
+      "piyoz",
+      "yoğ"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "There isn't some bread.",
+      "There isn't a bread any.",
+      "There aren't any bread.",
+      "There isn't any bread."
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Flour\" ma'nosi?",
+     "v": [
+      "şakar",
+      "guruç",
+      "tuz",
+      "un"
+     ],
+     "t": 3
+    },
+    {
+     "s": "a ___ of water",
+     "v": [
+      "loaf",
+      "slice",
+      "bottle",
+      "piece"
+     ],
+     "t": 2
+    }
+   ]
   },
   {
    "n": 23,
@@ -5607,7 +6147,277 @@
    "grammatika": "How much / How many",
    "lugatMavzu": "Pul, narxlar",
    "topshiriq": "Dökon dialogini yozing",
-   "kalit": "How much / How many — özbek tilida"
+   "kalit": "How much / How many — özbek tilida",
+   "konspekt": {
+    "qoida": "How many — sanaladigan otlar bilan (neçta?): How many apples? How much — sanalmaydigan otlar bilan (qança?): How much water? Narxni söraş: How much is it? (bitta narsa) / How much are they? (köp narsa) — Bu qança turadi? Javob: It's 5,000 soums. They're 10 dollars.",
+    "misollar": [
+     "How many students are there?",
+     "How much milk do you need?",
+     "How much is this T-shirt? — It's 50,000 soums.",
+     "How much are the apples? — They're 15,000 soums a kilo."
+    ],
+    "lugat": [
+     [
+      "price",
+      "narx"
+     ],
+     [
+      "cost",
+      "turmoq (narxi)"
+     ],
+     [
+      "cheap",
+      "arzon"
+     ],
+     [
+      "expensive",
+      "qimmat"
+     ],
+     [
+      "money",
+      "pul"
+     ],
+     [
+      "pay",
+      "tölamoq"
+     ],
+     [
+      "change",
+      "qaytim"
+     ],
+     [
+      "cash",
+      "naqd pul"
+     ],
+     [
+      "card",
+      "karta"
+     ],
+     [
+      "sale",
+      "çegirmali sotuv"
+     ],
+     [
+      "customer",
+      "xaridor"
+     ],
+     [
+      "shop assistant",
+      "sotuvçi"
+     ]
+    ]
+   },
+   "testlar": [
+    {
+     "s": "How ___ apples do you want?",
+     "v": [
+      "lot",
+      "many",
+      "more",
+      "much"
+     ],
+     "t": 1
+    },
+    {
+     "s": "How ___ water do you drink?",
+     "v": [
+      "more",
+      "lot",
+      "much",
+      "many"
+     ],
+     "t": 2
+    },
+    {
+     "s": "How much ___ this bag?",
+     "v": [
+      "is",
+      "does",
+      "are",
+      "do"
+     ],
+     "t": 0
+    },
+    {
+     "s": "How much ___ these shoes?",
+     "v": [
+      "does",
+      "is",
+      "are",
+      "do"
+     ],
+     "t": 2
+    },
+    {
+     "s": "\"Cheap\" ma'nosi?",
+     "v": [
+      "narx",
+      "arzon",
+      "qimmat",
+      "qaytim"
+     ],
+     "t": 1
+    },
+    {
+     "s": "\"Change\" (dökonda) ma'nosi?",
+     "v": [
+      "qaytim",
+      "karta",
+      "xaridor",
+      "narx"
+     ],
+     "t": 0
+    },
+    {
+     "s": "How ___ brothers have you got?",
+     "v": [
+      "many",
+      "lot",
+      "more",
+      "much"
+     ],
+     "t": 0
+    },
+    {
+     "s": "How ___ money have you got?",
+     "v": [
+      "lot",
+      "more",
+      "much",
+      "many"
+     ],
+     "t": 2
+    },
+    {
+     "s": "\"Expensive\" ma'nosi?",
+     "v": [
+      "arzon",
+      "qimmat",
+      "naqd pul",
+      "çegirma"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Can I ___ by card?",
+     "v": [
+      "pay",
+      "to pay",
+      "paying",
+      "pays"
+     ],
+     "t": 0
+    }
+   ],
+   "mashqlar": [
+    {
+     "tur": "Böşliq",
+     "topshiriq": "How ___ sugar? How ___ eggs?",
+     "javob": "much, many"
+    },
+    {
+     "tur": "Savol",
+     "topshiriq": "\"Bu kitob qança turadi?\" — inglizçada",
+     "javob": "How much is this book?"
+    },
+    {
+     "tur": "Xatoni topiş",
+     "topshiriq": "How many milk do you want?",
+     "javob": "How much milk do you want?"
+    },
+    {
+     "tur": "Tarjima",
+     "topshiriq": "Bu qimmat emas, arzon.",
+     "javob": "It isn't expensive, it's cheap."
+    },
+    {
+     "tur": "Speaking",
+     "topshiriq": "Dökonda xaridor va sotuvçi dialogini aytib voice yuboring.",
+     "javob": "Ustoz yoki AI tekşiradi"
+    }
+   ],
+   "diagnostika": [
+    {
+     "s": "How ___ chairs are there?",
+     "v": [
+      "lot",
+      "much",
+      "many",
+      "more"
+     ],
+     "t": 2
+    },
+    {
+     "s": "How ___ rice do we need?",
+     "v": [
+      "lot",
+      "more",
+      "many",
+      "much"
+     ],
+     "t": 3
+    },
+    {
+     "s": "How much ___ the bananas?",
+     "v": [
+      "is",
+      "do",
+      "does",
+      "are"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Price\" ma'nosi?",
+     "v": [
+      "çegirma",
+      "pul",
+      "karta",
+      "narx"
+     ],
+     "t": 3
+    },
+    {
+     "s": "How ___ is this coat?",
+     "v": [
+      "much",
+      "many",
+      "more",
+      "lot"
+     ],
+     "t": 0
+    },
+    {
+     "s": "\"Pay\" ma'nosi?",
+     "v": [
+      "qaytarmoq",
+      "sotib olmoq",
+      "tölamoq",
+      "sotmoq"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "How many cheese are there?",
+      "How many cheese is there?",
+      "How much cheeses are there?",
+      "How much cheese is there?"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Customer\" ma'nosi?",
+     "v": [
+      "xaridor",
+      "bozor",
+      "sotuvçi",
+      "dökon"
+     ],
+     "t": 0
+    }
+   ]
   },
   {
    "n": 24,
@@ -5616,7 +6426,277 @@
    "grammatika": "like / love / hate + -ing",
    "lugatMavzu": "Hobbilar",
    "topshiriq": "Nimani yoqtirasiz — voice yuboring",
-   "kalit": "like / love / hate + -ing — özbek tilida"
+   "kalit": "like / love / hate + -ing — özbek tilida",
+   "konspekt": {
+    "qoida": "Yoqtirgan işni aytiş: like / love / enjoy / hate + fe'l-ing: I like reading. She loves dancing. He hates getting up early. -ing qoidalari: oxiridagi -e tuşadi: dance → dancing. Qisqa söz undoş-unli-undoş bilan tugasa, oxirgi harf ikkilanadi: swim → swimming, run → running. He/she bilan: likes, loves, hates.",
+    "misollar": [
+     "I like playing chess.",
+     "She loves dancing.",
+     "My brother hates getting up early.",
+     "Do you enjoy reading? — Yes, I do."
+    ],
+    "lugat": [
+     [
+      "chess",
+      "şaxmat"
+     ],
+     [
+      "music",
+      "musiqa"
+     ],
+     [
+      "game",
+      "öyin"
+     ],
+     [
+      "film",
+      "film"
+     ],
+     [
+      "take photos",
+      "surat olmoq"
+     ],
+     [
+      "collect",
+      "yiğmoq (kolleksiya)"
+     ],
+     [
+      "free time",
+      "böş vaqt"
+     ],
+     [
+      "hate",
+      "yomon körmoq"
+     ],
+     [
+      "enjoy",
+      "zavqlanmoq"
+     ],
+     [
+      "prefer",
+      "afzal körmoq"
+     ],
+     [
+      "favourite",
+      "sevimli"
+     ],
+     [
+      "hobby",
+      "hobbi"
+     ]
+    ]
+   },
+   "testlar": [
+    {
+     "s": "I like ___ football.",
+     "v": [
+      "to playing",
+      "plays",
+      "play",
+      "playing"
+     ],
+     "t": 3
+    },
+    {
+     "s": "She loves ___.",
+     "v": [
+      "danced",
+      "danceing",
+      "dances",
+      "dancing"
+     ],
+     "t": 3
+    },
+    {
+     "s": "He hates ___ up early.",
+     "v": [
+      "gets",
+      "getting",
+      "get",
+      "geting"
+     ],
+     "t": 1
+    },
+    {
+     "s": "We enjoy ___ in the sea.",
+     "v": [
+      "swiming",
+      "swims",
+      "swim",
+      "swimming"
+     ],
+     "t": 3
+    },
+    {
+     "s": "My sister ___ reading books.",
+     "v": [
+      "like",
+      "likes",
+      "is like",
+      "liking"
+     ],
+     "t": 1
+    },
+    {
+     "s": "\"Hate\" ma'nosi?",
+     "v": [
+      "yaxşi körmoq",
+      "afzal körmoq",
+      "zavqlanmoq",
+      "yomon körmoq"
+     ],
+     "t": 3
+    },
+    {
+     "s": "Do you like ___ photos?",
+     "v": [
+      "takes",
+      "take",
+      "taking",
+      "took"
+     ],
+     "t": 2
+    },
+    {
+     "s": "\"Free time\" ma'nosi?",
+     "v": [
+      "böş vaqt",
+      "hobbi",
+      "iş vaqti",
+      "öyin"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "I don't like cooking.",
+      "I doesn't like cooking.",
+      "I don't like cook.",
+      "I not like cooking."
+     ],
+     "t": 0
+    },
+    {
+     "s": "run + ing = ?",
+     "v": [
+      "running",
+      "runs",
+      "runeing",
+      "runing"
+     ],
+     "t": 0
+    }
+   ],
+   "mashqlar": [
+    {
+     "tur": "-ing",
+     "topshiriq": "write, sit, read",
+     "javob": "writing, sitting, reading"
+    },
+    {
+     "tur": "Böşliq",
+     "topshiriq": "She loves ___ (sing).",
+     "javob": "singing"
+    },
+    {
+     "tur": "Xatoni topiş",
+     "topshiriq": "He like watching films.",
+     "javob": "He likes watching films."
+    },
+    {
+     "tur": "Tarjima",
+     "topshiriq": "Men böş vaqtimda şaxmat öynaşni yoqtiraman.",
+     "javob": "I like playing chess in my free time."
+    },
+    {
+     "tur": "Speaking",
+     "topshiriq": "Nimani yoqtirasiz va nimani yoqtirmaysiz — voice yuboring.",
+     "javob": "Ustoz yoki AI tekşiradi"
+    }
+   ],
+   "diagnostika": [
+    {
+     "s": "They love ___ films.",
+     "v": [
+      "watch",
+      "watching",
+      "watches",
+      "to watching"
+     ],
+     "t": 1
+    },
+    {
+     "s": "He enjoys ___.",
+     "v": [
+      "cooking",
+      "cook",
+      "cooked",
+      "cooks"
+     ],
+     "t": 0
+    },
+    {
+     "s": "I hate ___ late.",
+     "v": [
+      "being",
+      "be",
+      "been",
+      "am"
+     ],
+     "t": 0
+    },
+    {
+     "s": "make + ing = ?",
+     "v": [
+      "making",
+      "makeing",
+      "makes",
+      "makking"
+     ],
+     "t": 0
+    },
+    {
+     "s": "\"Collect\" ma'nosi?",
+     "v": [
+      "sotmoq",
+      "öynamoq",
+      "zavqlanmoq",
+      "yiğmoq"
+     ],
+     "t": 3
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "She like drawing.",
+      "She likes drawing.",
+      "She liking drawing.",
+      "She likes draw."
+     ],
+     "t": 1
+    },
+    {
+     "s": "\"Favourite\" ma'nosi?",
+     "v": [
+      "katta",
+      "sevimli",
+      "böş",
+      "tez"
+     ],
+     "t": 1
+    },
+    {
+     "s": "sit + ing = ?",
+     "v": [
+      "sitteing",
+      "sitting",
+      "siting",
+      "sits"
+     ],
+     "t": 1
+    }
+   ]
   },
   {
    "n": 25,
@@ -5625,7 +6705,277 @@
    "grammatika": "me / him / her / us / them",
    "lugatMavzu": "Odamlar, munosabatlar",
    "topshiriq": "Gaplardagi otni olmoş bilan almaştiring",
-   "kalit": "me / him / her / us / them — özbek tilida"
+   "kalit": "me / him / her / us / them — özbek tilida",
+   "konspekt": {
+    "qoida": "Ega (kim?) va töldiruvçi (kimni? kimga?) olmoşlari: I → me, you → you, he → him, she → her, it → it, we → us, they → them. Töldiruvçi fe'ldan yoki predlogdan keyin keladi: I know him. Look at me. This is for them.",
+    "misollar": [
+     "I love my mum. I love her.",
+     "Can you help me?",
+     "Ali is my friend. I often call him.",
+     "These flowers are for them."
+    ],
+    "lugat": [
+     [
+      "neighbour",
+      "qöşni"
+     ],
+     [
+      "classmate",
+      "sinfdoş"
+     ],
+     [
+      "best friend",
+      "eng yaqin döst"
+     ],
+     [
+      "boy",
+      "öğil bola"
+     ],
+     [
+      "girl",
+      "qiz bola"
+     ],
+     [
+      "people",
+      "odamlar"
+     ],
+     [
+      "baby",
+      "çaqaloq"
+     ],
+     [
+      "teenager",
+      "ösmir"
+     ],
+     [
+      "adult",
+      "katta yoşli"
+     ],
+     [
+      "call",
+      "qönğiroq qilmoq"
+     ],
+     [
+      "meet",
+      "uçraşmoq"
+     ],
+     [
+      "visit",
+      "mehmonga bormoq"
+     ]
+    ]
+   },
+   "testlar": [
+    {
+     "s": "I know Ali. I know ___.",
+     "v": [
+      "his",
+      "him",
+      "her",
+      "he"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Can you help ___? (men)",
+     "v": [
+      "my",
+      "mine",
+      "me",
+      "I"
+     ],
+     "t": 2
+    },
+    {
+     "s": "This is my sister. I love ___.",
+     "v": [
+      "her",
+      "she",
+      "him",
+      "hers"
+     ],
+     "t": 0
+    },
+    {
+     "s": "We are here! Look at ___.",
+     "v": [
+      "them",
+      "us",
+      "we",
+      "our"
+     ],
+     "t": 1
+    },
+    {
+     "s": "The children are in the park. I can see ___.",
+     "v": [
+      "they",
+      "them",
+      "us",
+      "their"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Where is the cat? I can't find ___.",
+     "v": [
+      "its",
+      "them",
+      "him",
+      "it"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Neighbour\" ma'nosi?",
+     "v": [
+      "qöşni",
+      "ösmir",
+      "çaqaloq",
+      "sinfdoş"
+     ],
+     "t": 0
+    },
+    {
+     "s": "These books are for ___. (siz)",
+     "v": [
+      "yours",
+      "you",
+      "your",
+      "yourself"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "She calls my every day.",
+      "She calls me every day.",
+      "She calls I every day.",
+      "Her calls me every day."
+     ],
+     "t": 1
+    },
+    {
+     "s": "\"Visit\" ma'nosi?",
+     "v": [
+      "mehmonga bormoq",
+      "kutmoq",
+      "uçraşmoq",
+      "qönğiroq qilmoq"
+     ],
+     "t": 0
+    }
+   ],
+   "mashqlar": [
+    {
+     "tur": "Almaştiriş",
+     "topshiriq": "I see Malika. → I see ...",
+     "javob": "I see her."
+    },
+    {
+     "tur": "Almaştiriş",
+     "topshiriq": "We help our parents. → We help ...",
+     "javob": "We help them."
+    },
+    {
+     "tur": "Xatoni topiş",
+     "topshiriq": "Please call I tomorrow.",
+     "javob": "Please call me tomorrow."
+    },
+    {
+     "tur": "Tarjima",
+     "topshiriq": "U (erkak) bizni yaxşi biladi.",
+     "javob": "He knows us well."
+    },
+    {
+     "tur": "Writing",
+     "topshiriq": "Eng yaqin döstingiz haqida 5 gap yozing (him/her bilan).",
+     "javob": "Örnak: My best friend is Aziz. I meet him every day..."
+    }
+   ],
+   "diagnostika": [
+    {
+     "s": "I like you and you like ___.",
+     "v": [
+      "mine",
+      "I",
+      "my",
+      "me"
+     ],
+     "t": 3
+    },
+    {
+     "s": "Bobur is here. Talk to ___.",
+     "v": [
+      "him",
+      "them",
+      "his",
+      "he"
+     ],
+     "t": 0
+    },
+    {
+     "s": "My parents are great. I love ___.",
+     "v": [
+      "them",
+      "their",
+      "they",
+      "us"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Please wait for ___. (biz)",
+     "v": [
+      "we",
+      "our",
+      "them",
+      "us"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Classmate\" ma'nosi?",
+     "v": [
+      "örgatuvçi",
+      "sinfdoş",
+      "çaqaloq",
+      "qöşni"
+     ],
+     "t": 1
+    },
+    {
+     "s": "This is Kate. Do you know ___?",
+     "v": [
+      "she",
+      "hers",
+      "her",
+      "him"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "Give it to them.",
+      "Give it to their.",
+      "Give it to they.",
+      "Give its to them."
+     ],
+     "t": 0
+    },
+    {
+     "s": "\"Meet\" ma'nosi?",
+     "v": [
+      "kutmoq",
+      "mehmonga bormoq",
+      "uçraşmoq",
+      "gaplaşmoq"
+     ],
+     "t": 2
+    }
+   ]
   },
   {
    "n": 26,
@@ -5634,7 +6984,277 @@
    "grammatika": "Present Continuous (+)",
    "lugatMavzu": "Harakatlar",
    "topshiriq": "Rasmdagi odamlar nima qilyapti — 6 gap",
-   "kalit": "Present Continuous (+) — özbek tilida"
+   "kalit": "Present Continuous (+) — özbek tilida",
+   "konspekt": {
+    "qoida": "Present Continuous — ayni damda bölayotgan iş. Tuzilişi: am/is/are + fe'l-ing: I am reading. She is sleeping. They are playing. Qisqa şakli: I'm, she's, they're. -ing qoidalari 24-darsdagidek: write → writing, sit → sitting.",
+    "misollar": [
+     "I'm reading a book now.",
+     "She is talking on the phone.",
+     "The children are playing in the garden.",
+     "Look! The baby is laughing."
+    ],
+    "lugat": [
+     [
+      "walk",
+      "piyoda yurmoq"
+     ],
+     [
+      "talk",
+      "gaplaşmoq"
+     ],
+     [
+      "laugh",
+      "kulmoq"
+     ],
+     [
+      "cry",
+      "yiğlamoq"
+     ],
+     [
+      "sleep",
+      "uxlamoq"
+     ],
+     [
+      "wait",
+      "kutmoq"
+     ],
+     [
+      "carry",
+      "kötarib olib bormoq"
+     ],
+     [
+      "smile",
+      "jilmaymoq"
+     ],
+     [
+      "shout",
+      "baqirmoq"
+     ],
+     [
+      "build",
+      "qurmoq"
+     ],
+     [
+      "fly",
+      "uçmoq"
+     ],
+     [
+      "throw",
+      "otmoq"
+     ]
+    ]
+   },
+   "testlar": [
+    {
+     "s": "I ___ reading now.",
+     "v": [
+      "are",
+      "is",
+      "am",
+      "be"
+     ],
+     "t": 2
+    },
+    {
+     "s": "She ___ sleeping.",
+     "v": [
+      "be",
+      "is",
+      "are",
+      "am"
+     ],
+     "t": 1
+    },
+    {
+     "s": "They ___ playing football.",
+     "v": [
+      "be",
+      "am",
+      "are",
+      "is"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Look! The bird is ___.",
+     "v": [
+      "flying",
+      "flyed",
+      "fly",
+      "flys"
+     ],
+     "t": 0
+    },
+    {
+     "s": "He is ___ a letter.",
+     "v": [
+      "writes",
+      "writeing",
+      "writing",
+      "write"
+     ],
+     "t": 2
+    },
+    {
+     "s": "We ___ waiting for the bus.",
+     "v": [
+      "is",
+      "be",
+      "am",
+      "are"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Laugh\" ma'nosi?",
+     "v": [
+      "yiğlamoq",
+      "kulmoq",
+      "jilmaymoq",
+      "baqirmoq"
+     ],
+     "t": 1
+    },
+    {
+     "s": "The baby is ___.",
+     "v": [
+      "cryes",
+      "crying",
+      "crys",
+      "cry"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "My dad building a house.",
+      "My dad are building a house.",
+      "My dad is build a house.",
+      "My dad is building a house."
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Wait\" ma'nosi?",
+     "v": [
+      "kutmoq",
+      "yurmoq",
+      "uxlamoq",
+      "otmoq"
+     ],
+     "t": 0
+    }
+   ],
+   "mashqlar": [
+    {
+     "tur": "Böşliq",
+     "topshiriq": "I ___ (walk) to school now.",
+     "javob": "am walking"
+    },
+    {
+     "tur": "Böşliq",
+     "topshiriq": "They ___ (sit) in the garden.",
+     "javob": "are sitting"
+    },
+    {
+     "tur": "Xatoni topiş",
+     "topshiriq": "She is talk on the phone.",
+     "javob": "She is talking on the phone."
+    },
+    {
+     "tur": "Tarjima",
+     "topshiriq": "Bolalar hozir kulyapti.",
+     "javob": "The children are laughing now."
+    },
+    {
+     "tur": "Writing",
+     "topshiriq": "Atrofingizdagi odamlar hozir nima qilyapti — 6 gap yozing.",
+     "javob": "Örnak: A man is walking. A girl is smiling..."
+    }
+   ],
+   "diagnostika": [
+    {
+     "s": "You ___ working hard.",
+     "v": [
+      "am",
+      "is",
+      "be",
+      "are"
+     ],
+     "t": 3
+    },
+    {
+     "s": "My mum ___ cooking dinner.",
+     "v": [
+      "be",
+      "are",
+      "is",
+      "am"
+     ],
+     "t": 2
+    },
+    {
+     "s": "I ___ talking to my friend.",
+     "v": [
+      "am",
+      "are",
+      "be",
+      "is"
+     ],
+     "t": 0
+    },
+    {
+     "s": "The boys are ___ the ball.",
+     "v": [
+      "throw",
+      "throws",
+      "throwed",
+      "throwing"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Carry\" ma'nosi?",
+     "v": [
+      "kutmoq",
+      "qurmoq",
+      "kötarib olib bormoq",
+      "otmoq"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "We are sitting in the park.",
+      "We are siting in the park.",
+      "We is sitting in the park.",
+      "We sitting in the park."
+     ],
+     "t": 0
+    },
+    {
+     "s": "\"Shout\" ma'nosi?",
+     "v": [
+      "yiğlamoq",
+      "kulmoq",
+      "gapirmoq",
+      "baqirmoq"
+     ],
+     "t": 3
+    },
+    {
+     "s": "smile + ing = ?",
+     "v": [
+      "smiling",
+      "smileing",
+      "smiles",
+      "smilling"
+     ],
+     "t": 0
+    }
+   ]
   },
   {
    "n": 27,
@@ -5643,7 +7263,277 @@
    "grammatika": "Present Continuous (−, ?)",
    "lugatMavzu": "Harakatlar 2",
    "topshiriq": "Dösingizga hozir nima qilyapsan deb 5 savol",
-   "kalit": "Present Continuous (−, ?) — özbek tilida"
+   "kalit": "Present Continuous (−, ?) — özbek tilida",
+   "konspekt": {
+    "qoida": "Inkor: am/is/are + not + fe'l-ing: I'm not working. He isn't sleeping. They aren't playing. Söroq: am/is/are boşiga ötadi: Are you listening? Is she cooking? Qisqa javob: Yes, I am. / No, she isn't. Savol sözi bilan: What are you doing? — Nima qilyapsan?",
+    "misollar": [
+     "I'm not sleeping, I'm reading.",
+     "Is he doing his homework? — Yes, he is.",
+     "Are they watching TV? — No, they aren't.",
+     "What are you doing right now?"
+    ],
+    "lugat": [
+     [
+      "send",
+      "yubormoq"
+     ],
+     [
+      "message",
+      "xabar"
+     ],
+     [
+      "look for",
+      "qidirmoq"
+     ],
+     [
+      "try",
+      "harakat qilmoq"
+     ],
+     [
+      "learn",
+      "örganmoq"
+     ],
+     [
+      "teach",
+      "örgatmoq"
+     ],
+     [
+      "think",
+      "öylamoq"
+     ],
+     [
+      "fix",
+      "tuzatmoq"
+     ],
+     [
+      "clean",
+      "tozalamoq"
+     ],
+     [
+      "tidy",
+      "yiğiştirmoq"
+     ],
+     [
+      "right now",
+      "ayni damda"
+     ],
+     [
+      "at the moment",
+      "hozirgi paytda"
+     ]
+    ]
+   },
+   "testlar": [
+    {
+     "s": "She ___ cooking now. (inkor)",
+     "v": [
+      "don't",
+      "isn't",
+      "aren't",
+      "not"
+     ],
+     "t": 1
+    },
+    {
+     "s": "___ you listening to me?",
+     "v": [
+      "Is",
+      "Do",
+      "Are",
+      "Am"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Is he sleeping? — No, he ___.",
+     "v": [
+      "isn't",
+      "not",
+      "aren't",
+      "doesn't"
+     ],
+     "t": 0
+    },
+    {
+     "s": "What ___ you doing?",
+     "v": [
+      "are",
+      "does",
+      "do",
+      "is"
+     ],
+     "t": 0
+    },
+    {
+     "s": "They ___ watching TV. (inkor)",
+     "v": [
+      "aren't",
+      "don't",
+      "isn't",
+      "not"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Are you learning English? — Yes, I ___.",
+     "v": [
+      "do",
+      "is",
+      "am",
+      "are"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "Is she cleaning her room?",
+      "She cleaning is her room?",
+      "Does she cleaning her room?",
+      "Is she clean her room?"
+     ],
+     "t": 0
+    },
+    {
+     "s": "\"Look for\" ma'nosi?",
+     "v": [
+      "tuzatmoq",
+      "qidirmoq",
+      "yubormoq",
+      "öylamoq"
+     ],
+     "t": 1
+    },
+    {
+     "s": "I ___ not working right now.",
+     "v": [
+      "is",
+      "am",
+      "do",
+      "are"
+     ],
+     "t": 1
+    },
+    {
+     "s": "\"At the moment\" ma'nosi?",
+     "v": [
+      "ba'zan",
+      "keçqurun",
+      "hozirgi paytda",
+      "har kuni"
+     ],
+     "t": 2
+    }
+   ],
+   "mashqlar": [
+    {
+     "tur": "Inkor",
+     "topshiriq": "He is fixing his bike. → inkor qiling.",
+     "javob": "He isn't fixing his bike."
+    },
+    {
+     "tur": "Söroq",
+     "topshiriq": "They are learning French. → söroq qiling.",
+     "javob": "Are they learning French?"
+    },
+    {
+     "tur": "Qisqa javob",
+     "topshiriq": "Is your mum cooking? — No, ...",
+     "javob": "No, she isn't."
+    },
+    {
+     "tur": "Xatoni topiş",
+     "topshiriq": "Do you reading now?",
+     "javob": "Are you reading now?"
+    },
+    {
+     "tur": "Writing",
+     "topshiriq": "Dösingizga \"hozir nima qilyapsan\" mavzusida 5 ta savol tuzing.",
+     "javob": "Örnak: What are you doing? Are you watching TV?..."
+    }
+   ],
+   "diagnostika": [
+    {
+     "s": "I ___ not playing.",
+     "v": [
+      "are",
+      "is",
+      "do",
+      "am"
+     ],
+     "t": 3
+    },
+    {
+     "s": "___ your brother sleeping?",
+     "v": [
+      "Do",
+      "Is",
+      "Does",
+      "Are"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Are they tidying the room? — Yes, they ___.",
+     "v": [
+      "does",
+      "are",
+      "is",
+      "do"
+     ],
+     "t": 1
+    },
+    {
+     "s": "We ___ waiting. (inkor)",
+     "v": [
+      "isn't",
+      "not",
+      "aren't",
+      "don't"
+     ],
+     "t": 2
+    },
+    {
+     "s": "\"Teach\" ma'nosi?",
+     "v": [
+      "örganmoq",
+      "örgatmoq",
+      "tuzatmoq",
+      "tozalamoq"
+     ],
+     "t": 1
+    },
+    {
+     "s": "What is she ___?",
+     "v": [
+      "do",
+      "does",
+      "doing",
+      "did"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "He isn't send a message.",
+      "He not sending a message.",
+      "He doesn't sending a message.",
+      "He isn't sending a message."
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Clean\" (fe'l) ma'nosi?",
+     "v": [
+      "tuzatmoq",
+      "örgatmoq",
+      "qidirmoq",
+      "tozalamoq"
+     ],
+     "t": 3
+    }
+   ]
   },
   {
    "n": 28,
@@ -5652,7 +7542,277 @@
    "grammatika": "Present Simple vs Present Continuous",
    "lugatMavzu": "Takrorlaş",
    "topshiriq": "Ikki zamonni aralaştirib 6 gap",
-   "kalit": "Present Simple vs Present Continuous — özbek tilida"
+   "kalit": "Present Simple vs Present Continuous — özbek tilida",
+   "konspekt": {
+    "qoida": "Present Simple — odat, tez-tez bölib turadigan iş: I play football every Sunday. Present Continuous — ayni damda bölayotgan iş: I'm playing football now. Belgi sözlar: every day, usually, always, on Mondays → Simple; now, right now, at the moment, Look!, Listen! → Continuous. Like, love, know, want, understand odatda Continuous'da işlatilmaydi: I know (\"I'm knowing\" emas).",
+    "misollar": [
+     "She usually walks to school, but today she is taking a bus.",
+     "I drink tea every morning. Now I'm drinking coffee.",
+     "Look! It's snowing.",
+     "I know the answer."
+    ],
+    "lugat": [
+     [
+      "now",
+      "hozir"
+     ],
+     [
+      "today",
+      "bugun"
+     ],
+     [
+      "every week",
+      "har hafta"
+     ],
+     [
+      "on Mondays",
+      "duşanba kunlari"
+     ],
+     [
+      "Look!",
+      "Qara!"
+     ],
+     [
+      "Listen!",
+      "Eşit!"
+     ],
+     [
+      "these days",
+      "şu kunlarda"
+     ],
+     [
+      "at weekends",
+      "dam oliş kunlarida"
+     ],
+     [
+      "currently",
+      "hozirda"
+     ],
+     [
+      "normally",
+      "odatda"
+     ],
+     [
+      "this week",
+      "şu hafta"
+     ],
+     [
+      "tonight",
+      "bugun keçqurun"
+     ]
+    ]
+   },
+   "testlar": [
+    {
+     "s": "I ___ football every Sunday.",
+     "v": [
+      "am playing",
+      "play",
+      "playing",
+      "plays"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Look! The cat ___ the fish.",
+     "v": [
+      "eating",
+      "is eating",
+      "eat",
+      "eats"
+     ],
+     "t": 1
+    },
+    {
+     "s": "She usually ___ to school.",
+     "v": [
+      "is walking",
+      "walks",
+      "walking",
+      "walk"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Listen! Someone ___.",
+     "v": [
+      "sing",
+      "sings",
+      "singing",
+      "is singing"
+     ],
+     "t": 3
+    },
+    {
+     "s": "I ___ the answer.",
+     "v": [
+      "knows",
+      "knowing",
+      "know",
+      "am knowing"
+     ],
+     "t": 2
+    },
+    {
+     "s": "We ___ dinner right now.",
+     "v": [
+      "are having",
+      "has",
+      "have",
+      "having"
+     ],
+     "t": 0
+    },
+    {
+     "s": "He ___ TV every evening.",
+     "v": [
+      "is watching",
+      "watch",
+      "watching",
+      "watches"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Currently\" ma'nosi?",
+     "v": [
+      "hozirda",
+      "bugun keçqurun",
+      "odatda",
+      "har hafta"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "I understanding you now.",
+      "I am understanding you now.",
+      "I understand you now.",
+      "I understands you now."
+     ],
+     "t": 2
+    },
+    {
+     "s": "My dad works in a bank, but this week he ___ at home.",
+     "v": [
+      "work",
+      "is working",
+      "works",
+      "working"
+     ],
+     "t": 1
+    }
+   ],
+   "mashqlar": [
+    {
+     "tur": "Tanlang",
+     "topshiriq": "I (drink / am drinking) tea every morning.",
+     "javob": "drink"
+    },
+    {
+     "tur": "Tanlang",
+     "topshiriq": "Be quiet! The baby (sleeps / is sleeping).",
+     "javob": "is sleeping"
+    },
+    {
+     "tur": "Xatoni topiş",
+     "topshiriq": "I am wanting a new phone.",
+     "javob": "I want a new phone."
+    },
+    {
+     "tur": "Böşliq",
+     "topshiriq": "She ___ (study) English every day. Now she ___ (do) her homework.",
+     "javob": "studies, is doing"
+    },
+    {
+     "tur": "Writing",
+     "topshiriq": "Odatdagi kuningiz va hozir nima qilayotganingiz haqida 6 gap yozing.",
+     "javob": "Örnak: I usually get up at 7. Now I'm sitting at my desk..."
+    }
+   ],
+   "diagnostika": [
+    {
+     "s": "They ___ basketball on Fridays.",
+     "v": [
+      "playing",
+      "are playing",
+      "plays",
+      "play"
+     ],
+     "t": 3
+    },
+    {
+     "s": "Be quiet! The baby ___.",
+     "v": [
+      "sleep",
+      "sleeping",
+      "is sleeping",
+      "sleeps"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Water ___ at 100 degrees.",
+     "v": [
+      "boils",
+      "boil",
+      "boiling",
+      "is boiling"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Look! They ___.",
+     "v": [
+      "dance",
+      "dancing",
+      "are dancing",
+      "dances"
+     ],
+     "t": 2
+    },
+    {
+     "s": "I ___ what you mean.",
+     "v": [
+      "am understanding",
+      "understanding",
+      "understands",
+      "understand"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Tonight\" ma'nosi?",
+     "v": [
+      "odatda",
+      "şu hafta",
+      "bugun",
+      "bugun keçqurun"
+     ],
+     "t": 3
+    },
+    {
+     "s": "He ___ his homework at the moment.",
+     "v": [
+      "does",
+      "is doing",
+      "do",
+      "doing"
+     ],
+     "t": 1
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "I going to school on Mondays.",
+      "I go to school on Mondays.",
+      "I goes to school on Mondays.",
+      "I am go to school on Mondays."
+     ],
+     "t": 1
+    }
+   ]
   },
   {
    "n": 29,
@@ -5661,7 +7821,277 @@
    "grammatika": "What are you wearing?",
    "lugatMavzu": "Kiyimlar",
    "topshiriq": "Bugungi kiyimingizni tasvirlang",
-   "kalit": "What are you wearing? — özbek tilida"
+   "kalit": "What are you wearing? — özbek tilida",
+   "konspekt": {
+    "qoida": "Hozir kiyib turgan kiyim: What are you wearing? — I'm wearing jeans and a T-shirt. Odatda kiyadigan: I usually wear a uniform. Ba'zi kiyimlar doim köplikda: trousers, jeans, shorts — \"a trousers\" emas: These jeans are new. Bitta deyiş uçun: a pair of trousers, a pair of shoes.",
+    "misollar": [
+     "What are you wearing today?",
+     "I'm wearing a black jacket.",
+     "My jeans are blue.",
+     "I need a new pair of shoes."
+    ],
+    "lugat": [
+     [
+      "shirt",
+      "köylak (erkaklar)"
+     ],
+     [
+      "T-shirt",
+      "futbolka"
+     ],
+     [
+      "trousers",
+      "şim"
+     ],
+     [
+      "jeans",
+      "jinsi şim"
+     ],
+     [
+      "dress",
+      "ayollar köylagi"
+     ],
+     [
+      "skirt",
+      "yubka"
+     ],
+     [
+      "jacket",
+      "kurtka"
+     ],
+     [
+      "coat",
+      "palto"
+     ],
+     [
+      "shoes",
+      "tufli"
+     ],
+     [
+      "trainers",
+      "krossovka"
+     ],
+     [
+      "socks",
+      "paypoq"
+     ],
+     [
+      "wear",
+      "kiymoq"
+     ]
+    ]
+   },
+   "testlar": [
+    {
+     "s": "What ___ you wearing?",
+     "v": [
+      "does",
+      "are",
+      "do",
+      "is"
+     ],
+     "t": 1
+    },
+    {
+     "s": "She is ___ a red dress.",
+     "v": [
+      "wears",
+      "wear",
+      "weared",
+      "wearing"
+     ],
+     "t": 3
+    },
+    {
+     "s": "My jeans ___ new.",
+     "v": [
+      "am",
+      "is",
+      "be",
+      "are"
+     ],
+     "t": 3
+    },
+    {
+     "s": "a ___ of shoes",
+     "v": [
+      "pair",
+      "piece",
+      "bottle",
+      "glass"
+     ],
+     "t": 0
+    },
+    {
+     "s": "\"Trousers\" ma'nosi?",
+     "v": [
+      "palto",
+      "şim",
+      "yubka",
+      "paypoq"
+     ],
+     "t": 1
+    },
+    {
+     "s": "I usually ___ a uniform at school.",
+     "v": [
+      "wears",
+      "am wearing",
+      "wear",
+      "wearing"
+     ],
+     "t": 2
+    },
+    {
+     "s": "\"Socks\" ma'nosi?",
+     "v": [
+      "paypoq",
+      "krossovka",
+      "kurtka",
+      "tufli"
+     ],
+     "t": 0
+    },
+    {
+     "s": "It's very cold. Put on your ___.",
+     "v": [
+      "shorts",
+      "sandals",
+      "T-shirt",
+      "coat"
+     ],
+     "t": 3
+    },
+    {
+     "s": "Qaysi gap töğri?",
+     "v": [
+      "These trousers are nice.",
+      "These trousers is nice.",
+      "This trousers is nice.",
+      "A trousers is nice."
+     ],
+     "t": 0
+    },
+    {
+     "s": "\"Trainers\" ma'nosi?",
+     "v": [
+      "krossovka",
+      "paypoq",
+      "tufli",
+      "palto"
+     ],
+     "t": 0
+    }
+   ],
+   "mashqlar": [
+    {
+     "tur": "Böşliq",
+     "topshiriq": "Today I ___ (wear) a blue shirt.",
+     "javob": "am wearing"
+    },
+    {
+     "tur": "Xatoni topiş",
+     "topshiriq": "My jeans is old.",
+     "javob": "My jeans are old."
+    },
+    {
+     "tur": "Tarjima",
+     "topshiriq": "Menga yangi bir juft tufli kerak.",
+     "javob": "I need a new pair of shoes."
+    },
+    {
+     "tur": "Savol",
+     "topshiriq": "\"Bugun nima kiyib oldingiz?\" — inglizçada",
+     "javob": "What are you wearing today?"
+    },
+    {
+     "tur": "Writing",
+     "topshiriq": "Bugungi kiyimingizni 4–5 gapda tasvirlang.",
+     "javob": "Örnak: I'm wearing black jeans and a white T-shirt..."
+    }
+   ],
+   "diagnostika": [
+    {
+     "s": "He ___ wearing a jacket.",
+     "v": [
+      "am",
+      "do",
+      "are",
+      "is"
+     ],
+     "t": 3
+    },
+    {
+     "s": "I'm ___ trainers today.",
+     "v": [
+      "wears",
+      "wear",
+      "wearing",
+      "wore"
+     ],
+     "t": 2
+    },
+    {
+     "s": "Your shoes ___ dirty.",
+     "v": [
+      "am",
+      "are",
+      "is",
+      "be"
+     ],
+     "t": 1
+    },
+    {
+     "s": "\"Skirt\" ma'nosi?",
+     "v": [
+      "yubka",
+      "palto",
+      "şim",
+      "ayollar köylagi"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Qaysi töğri?",
+     "v": [
+      "a jeans",
+      "a pair of jeans",
+      "a pair of jean",
+      "an jeans"
+     ],
+     "t": 1
+    },
+    {
+     "s": "\"Coat\" ma'nosi?",
+     "v": [
+      "kurtka",
+      "köylak",
+      "şim",
+      "palto"
+     ],
+     "t": 3
+    },
+    {
+     "s": "What do you usually ___ at the weekend?",
+     "v": [
+      "are wearing",
+      "wearing",
+      "wear",
+      "wears"
+     ],
+     "t": 2
+    },
+    {
+     "s": "\"Jacket\" ma'nosi?",
+     "v": [
+      "paypoq",
+      "kurtka",
+      "futbolka",
+      "palto"
+     ],
+     "t": 1
+    }
+   ]
   },
   {
    "n": 30,
@@ -5670,7 +8100,277 @@
    "grammatika": "It's sunny / It's raining",
    "lugatMavzu": "Ob-havo",
    "topshiriq": "Bugungi ob-havo haqida voice yuboring",
-   "kalit": "It's sunny / It's raining — özbek tilida"
+   "kalit": "It's sunny / It's raining — özbek tilida",
+   "konspekt": {
+    "qoida": "Ob-havo \"it\" bilan aytiladi: It's sunny. It's cold. Söroq: What's the weather like? — Ob-havo qanday? Hozir bölayotgan: It's raining. It's snowing. Odatda: It often rains in spring. Sifat yasaş: sun → sunny, rain → rainy, cloud → cloudy, wind → windy, snow → snowy, fog → foggy. Harorat: It's 20 degrees.",
+    "misollar": [
+     "What's the weather like today? — It's sunny and warm.",
+     "It's raining now. Take an umbrella!",
+     "It often snows in winter.",
+     "It's minus 5 degrees."
+    ],
+    "lugat": [
+     [
+      "sunny",
+      "quyoşli"
+     ],
+     [
+      "rainy",
+      "yomğirli"
+     ],
+     [
+      "cloudy",
+      "bulutli"
+     ],
+     [
+      "windy",
+      "şamolli"
+     ],
+     [
+      "snowy",
+      "qorli"
+     ],
+     [
+      "foggy",
+      "tumanli"
+     ],
+     [
+      "warm",
+      "iliq"
+     ],
+     [
+      "cool",
+      "salqin"
+     ],
+     [
+      "rain",
+      "yomğir"
+     ],
+     [
+      "snow",
+      "qor"
+     ],
+     [
+      "sun",
+      "quyoş"
+     ],
+     [
+      "degree",
+      "daraja (harorat)"
+     ]
+    ]
+   },
+   "testlar": [
+    {
+     "s": "What's the weather ___?",
+     "v": [
+      "does",
+      "how",
+      "is",
+      "like"
+     ],
+     "t": 3
+    },
+    {
+     "s": "___ sunny today.",
+     "v": [
+      "They are",
+      "Is",
+      "There is",
+      "It's"
+     ],
+     "t": 3
+    },
+    {
+     "s": "Take an umbrella! It's ___.",
+     "v": [
+      "raining",
+      "rains",
+      "rained",
+      "rain"
+     ],
+     "t": 0
+    },
+    {
+     "s": "sun → sifat?",
+     "v": [
+      "sunny",
+      "suny",
+      "sunful",
+      "sunning"
+     ],
+     "t": 0
+    },
+    {
+     "s": "It often ___ in winter.",
+     "v": [
+      "snows",
+      "snowing",
+      "snow",
+      "is snowing"
+     ],
+     "t": 0
+    },
+    {
+     "s": "\"Cloudy\" ma'nosi?",
+     "v": [
+      "tumanli",
+      "bulutli",
+      "şamolli",
+      "quyoşli"
+     ],
+     "t": 1
+    },
+    {
+     "s": "\"Warm\" ma'nosi?",
+     "v": [
+      "iliq",
+      "qorli",
+      "salqin",
+      "sovuq"
+     ],
+     "t": 0
+    },
+    {
+     "s": "It's 25 ___.",
+     "v": [
+      "degrees",
+      "degree",
+      "points",
+      "grades"
+     ],
+     "t": 0
+    },
+    {
+     "s": "Look! It ___.",
+     "v": [
+      "snows",
+      "snowing",
+      "snow",
+      "is snowing"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Windy\" ma'nosi?",
+     "v": [
+      "yomğirli",
+      "bulutli",
+      "şamolli",
+      "qorli"
+     ],
+     "t": 2
+    }
+   ],
+   "mashqlar": [
+    {
+     "tur": "Sifat",
+     "topshiriq": "rain, cloud, fog",
+     "javob": "rainy, cloudy, foggy"
+    },
+    {
+     "tur": "Savol",
+     "topshiriq": "\"Ob-havo qanday?\" — inglizçada",
+     "javob": "What's the weather like?"
+    },
+    {
+     "tur": "Böşliq",
+     "topshiriq": "Look! It ___ (rain).",
+     "javob": "is raining"
+    },
+    {
+     "tur": "Xatoni topiş",
+     "topshiriq": "Is sunny today.",
+     "javob": "It's sunny today."
+    },
+    {
+     "tur": "Speaking",
+     "topshiriq": "Bugungi ob-havo haqida voice yuboring.",
+     "javob": "Ustoz yoki AI tekşiradi"
+    }
+   ],
+   "diagnostika": [
+    {
+     "s": "___ cold today.",
+     "v": [
+      "They're",
+      "It's",
+      "Is",
+      "There is"
+     ],
+     "t": 1
+    },
+    {
+     "s": "wind → sifat?",
+     "v": [
+      "windly",
+      "windful",
+      "winding",
+      "windy"
+     ],
+     "t": 3
+    },
+    {
+     "s": "It ___ a lot in autumn.",
+     "v": [
+      "is raining",
+      "raining",
+      "rains",
+      "rain"
+     ],
+     "t": 2
+    },
+    {
+     "s": "\"Foggy\" ma'nosi?",
+     "v": [
+      "qorli",
+      "iliq",
+      "tumanli",
+      "bulutli"
+     ],
+     "t": 2
+    },
+    {
+     "s": "What's the weather like? — It's ___.",
+     "v": [
+      "sunny",
+      "sunning",
+      "suns",
+      "sun"
+     ],
+     "t": 0
+    },
+    {
+     "s": "\"Cool\" (ob-havo) ma'nosi?",
+     "v": [
+      "iliq",
+      "quyoşli",
+      "issiq",
+      "salqin"
+     ],
+     "t": 3
+    },
+    {
+     "s": "Listen! It ___ outside.",
+     "v": [
+      "rains",
+      "raining",
+      "rain",
+      "is raining"
+     ],
+     "t": 3
+    },
+    {
+     "s": "\"Snow\" ma'nosi?",
+     "v": [
+      "qor",
+      "yomğir",
+      "quyoş",
+      "şamol"
+     ],
+     "t": 0
+    }
+   ]
   },
   {
    "n": 31,

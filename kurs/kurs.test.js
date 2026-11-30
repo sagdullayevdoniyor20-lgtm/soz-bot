@@ -30,7 +30,7 @@ function muhit({ hozir = new Date('2026-12-01T10:00:00Z') } = {}) {
 
 test('kontent: 40 dars, 1–10 to\'liq, placement 40 savol', () => {
   assert.equal(kontent.darslar.length, 40);
-  assert.equal(kontent.darslar.filter((d) => d.konspekt).length, 20);
+  assert.equal(kontent.darslar.filter((d) => d.konspekt).length, 30);
   assert.equal(kontent.placement.savollar.length, 40);
   for (const d of kontent.darslar.filter((x) => x.konspekt)) {
     assert.equal(d.testlar.length, 10);
