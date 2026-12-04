@@ -2,11 +2,10 @@ name: Dars yuborish
 
 on:
   schedule:
-    # Toshkent = UTC+5: 03:xx UTC = 08:xx, 15:xx UTC = 20:xx.
-    # GitHub jadvalni kechiktirishi yoki ba'zan tashlab ketishi mumkin, shuning uchun har bir darsga
-    # 3 ta urinish bor (08:07, 08:37, 09:17 va 20:07, 20:37, 21:17). Dars baribir bir marta yuboriladi.
-    - cron: '7,37 3,15 * * *'
-    - cron: '17 4,16 * * *'
+    # Toshkent = UTC+5. GitHub jadvalni soatlab kechiktiradi yoki urinishlarni tashlab ketadi,
+    # shuning uchun 08:07 dan 23:37 gacha har 30 daqiqada urinish bor. Har bir dars baribir bir marta
+    # yuboriladi: ertalabki 08:00–19:59 oralig'ida, kechki 20:00–23:59 oralig'ida (jadval.js).
+    - cron: '7,37 3-18 * * *'
   # Actions sahifasidagi "Run workflow" tugmasi.
   workflow_dispatch:
     inputs:

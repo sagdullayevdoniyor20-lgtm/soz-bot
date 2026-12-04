@@ -2,6 +2,9 @@
 export const VAQTLAR = ['08:00', '20:00'];
 // Bot o'chiq bo'lib qolsa, dars shu muddat ichida kechikib yuboriladi; undan keyin o'tkazib yuboriladi.
 export const KECHIKISH_DAQIQA = 120;
+// Darslar uchun oyna kengroq: GitHub Actions jadvali ba'zan 2–10 soat kechikadi yoki urinishlarni tashlab ketadi.
+// Ertalabki dars kechki dargacha (19:59), kechki dars yarim tungacha (23:59) yuborilishi mumkin; tunda post ketmaydi.
+export const DARS_KECHIKISHI = { '08:00': 12 * 60, '20:00': 4 * 60 };
 
 const formatlovchi = new Intl.DateTimeFormat('en-CA', {
   timeZone: 'Asia/Tashkent',
@@ -24,11 +27,13 @@ function daqiqaga(vaqt) {
 }
 
 // Hozir yuborilishi kerak bo'lgan dars ({ sana, vaqt }) yoki null.
-export function joriyDars(hozir = new Date(), vaqtlar = VAQTLAR, kechikish = KECHIKISH_DAQIQA) {
+// kechikish: daqiqa (son) yoki har bir vaqt uchun alohida { '08:00': daqiqa }.
+export function joriyDars(hozir = new Date(), vaqtlar = VAQTLAR, kechikish = DARS_KECHIKISHI) {
   const { sana, daqiqa } = toshkentVaqti(hozir);
   for (const vaqt of vaqtlar) {
     const boshi = daqiqaga(vaqt);
-    if (daqiqa >= boshi && daqiqa < boshi + kechikish) {
+    const oyna = typeof kechikish === 'number' ? kechikish : (kechikish[vaqt] ?? KECHIKISH_DAQIQA);
+    if (daqiqa >= boshi && daqiqa < boshi + oyna) {
       return { sana, vaqt };
     }
   }

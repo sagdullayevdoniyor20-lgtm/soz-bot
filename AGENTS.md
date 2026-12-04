@@ -19,7 +19,7 @@ Yana `reja.json` (30 kunlik kontent reja: YouTube, Instagram, Telegram) bo'yicha
 |---|---|
 | `bot.js` | Kompyuterda doimiy ishlash: har 30 soniyada jadvalni tekshiradi (`npm start`, baza `soz.db`) |
 | `bir-marta.js` | GitHub Actions: vaqti kelgan darsni yuboradi va chiqadi (baza `holat/darslar.db`) |
-| `.github/workflows/dars.yml` | Actions jadvali: har bir darsga 3 ta urinish, oxirida holatni commit qiladi |
+| `.github/workflows/dars.yml` | Actions jadvali: 08:07–23:37 har 30 daqiqada urinish, oxirida holatni commit qiladi |
 | `telegram.js` | Telegram API so'rovlari (`sendMessage`, `sendPoll`), 429 da qayta urinish |
 | `baza.js` | Barcha SQL shu yerda |
 | `jadval.js` | Toshkent vaqti va qaysi dars yuborilishi kerakligi |
@@ -60,7 +60,7 @@ Yana `reja.json` (30 kunlik kontent reja: YouTube, Instagram, Telegram) bo'yicha
 - Kanalda testlar anonim (`is_anonymous: true`).
 - Xabarlar orasida 4 soniya pauza (Telegram: bitta chatga daqiqasiga ~20 xabar).
 - `ADMIN_ID` (ixtiyoriy) ga xabar: yangi so'zlar 60 tadan (3 kun) kamayganda bir marta, tugaganda bir marta, takrorlash davrida har kuni ertalabki darsdan keyin. Adminga yuborib bo'lmasa, faqat logga yoziladi, dars to'xtamaydi.
-- Bot o'chiq bo'lib qolsa, dars 2 soat ichida kechikib yuboriladi, keyin o'tkazib yuboriladi. Bitta dars ikki marta yuborilmaydi; uzilib qolsa, qolgan joyidan davom etadi.
+- Bot o'chiq bo'lib qolsa yoki Actions kechiksa, ertalabki dars 19:59 gacha, kechki dars 23:59 gacha kechikib yuboriladi, keyin o'tkazib yuboriladi (tunda post ketmaydi; `DARS_KECHIKISHI`, `jadval.js`). Bitta dars ikki marta yuborilmaydi; uzilib qolsa, qolgan joyidan davom etadi.
 
 ## Rasm (10:00)
 
@@ -77,7 +77,7 @@ Yana `reja.json` (30 kunlik kontent reja: YouTube, Instagram, Telegram) bo'yicha
 
 ## Ishga tushirish usullari
 
-- **Asosiy usul: GitHub Actions.** `dars.yml` 08:07, 08:37, 09:17 va 20:07, 20:37, 21:17 da (Toshkent) `bir-marta.js` ni ishga tushiradi. Dars faqat bir marta yuboriladi. GitHub jadvalni kechiktirishi mumkin, shuning uchun urinishlar 2 soatlik oyna ichida.
+- **Asosiy usul: GitHub Actions.** `dars.yml` 08:07 dan 23:37 gacha har 30 daqiqada (Toshkent) `bir-marta.js` ni ishga tushiradi. Dars faqat bir marta yuboriladi. GitHub jadvalni soatlab kechiktirishi yoki tashlab ketishi mumkin (2026-yil dekabrda shunday bo'ldi), shuning uchun urinishlar ko'p va oyna keng.
 - Sozlamalar GitHub Secrets'da: `BOT_TOKEN`, `KANAL_ID`, `ADMIN_ID`.
 - `holat/darslar.db` repozitoriyda saqlanadi va uni faqat workflow o'zgartiradi. Qo'lda tahrirlanmaydi.
 - **Ikki usulni bir vaqtda ishlatmang:** Actions yoqiq bo'lsa, kompyuterda `npm start` ishlamasin, aks holda darslar ikki marta boradi.

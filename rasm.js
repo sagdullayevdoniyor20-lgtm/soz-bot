@@ -8,7 +8,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { joyRasmi } from './commons.js';
-import { joriyDars } from './jadval.js';
+import { joriyDars, KECHIKISH_DAQIQA } from './jadval.js';
 import { joylarniYukla, navbatdagiJoy, RASM_VAQTI, rasmMatni } from './joylar.js';
 import { telegramMijozi } from './telegram.js';
 
@@ -53,7 +53,7 @@ try {
   if (xato.code !== 'ENOENT') throw xato;
 }
 
-const dars = joriyDars(new Date(), [RASM_VAQTI]);
+const dars = joriyDars(new Date(), [RASM_VAQTI], KECHIKISH_DAQIQA);
 if (rejim === 'jadval') {
   if (!dars) {
     console.log(`Hozir rasm vaqti emas (${RASM_VAQTI}–11:59, Toshkent).`);

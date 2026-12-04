@@ -29,7 +29,7 @@ try {
   const natija = await vaqtiKelganDarsniYubor({
     baza, telegram: telegramMijozi(token), kanal, admin, sozlar: sozlarniYukla(),
   });
-  if (natija.holat === 'vaqt_emas') console.log('Hozir dars vaqti emas (08:00–09:59 yoki 20:00–21:59, Toshkent).');
+  if (natija.holat === 'vaqt_emas') console.log('Hozir dars vaqti emas (08:00–19:59 ertalabki, 20:00–23:59 kechki dars, Toshkent).');
   if (natija.holat === 'yuborilgan') console.log(`${natija.sana} ${natija.vaqt}: dars avvalroq yuborilgan.`);
   if (natija.holat === 'yuborildi') console.log(`${natija.sana} ${natija.vaqt}: dars yuborildi.`);
 } catch (xato) {

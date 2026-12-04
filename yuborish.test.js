@@ -170,7 +170,7 @@ test("bir martalik rejim: dars vaqti bo'lmasa hech narsa yubormaydi", async () =
   const baza = bazaniOch(':memory:');
   const telegram = soxtaTelegram();
   const natija = await vaqtiKelganDarsniYubor({
-    hozir: new Date('2026-11-07T06:00:00Z'), // 11:00 Toshkent
+    hozir: new Date('2026-11-07T20:00:00Z'), // ertasi 01:00 Toshkent
     ...umumiy(baza, telegram),
   });
   assert.deepEqual(natija, { holat: 'vaqt_emas' });
