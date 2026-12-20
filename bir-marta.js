@@ -5,7 +5,7 @@ import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { bazaniOch } from './baza.js';
 import { sozlarniYukla } from './sozlar.js';
-import { telegramMijozi } from './telegram.js';
+import { telegramMijozi, xatoMatni } from './telegram.js';
 import { vaqtiKelganDarsniYubor } from './yuborish.js';
 
 const HOLAT_PAPKASI = join(import.meta.dirname, 'holat');
@@ -34,7 +34,7 @@ try {
   if (natija.holat === 'yuborildi') console.log(`${natija.sana} ${natija.vaqt}: dars yuborildi.`);
 } catch (xato) {
   // Yarim yo'lda to'xtasa, holat saqlanadi va keyingi urinish qolgan joyidan davom etadi.
-  console.error(`Yuborishda xato: ${xato.message}`);
+  console.error(`Yuborishda xato: ${xatoMatni(xato)}`);
   process.exitCode = 1;
 } finally {
   baza.yop();

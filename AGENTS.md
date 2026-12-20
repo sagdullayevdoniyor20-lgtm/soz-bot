@@ -20,7 +20,7 @@ Yana `reja.json` (30 kunlik kontent reja: YouTube, Instagram, Telegram) bo'yicha
 | `bot.js` | Kompyuterda doimiy ishlash: har 30 soniyada jadvalni tekshiradi (`npm start`, baza `soz.db`) |
 | `bir-marta.js` | GitHub Actions: vaqti kelgan darsni yuboradi va chiqadi (baza `holat/darslar.db`) |
 | `.github/workflows/dars.yml` | Actions jadvali: 08:07–23:37 har 30 daqiqada urinish, oxirida holatni commit qiladi |
-| `telegram.js` | Telegram API so'rovlari (`sendMessage`, `sendPoll`), 429 da qayta urinish |
+| `telegram.js` | Telegram API so'rovlari (`sendMessage`, `sendPoll`), 429 da qayta urinish; tarmoq uzilsa yoki 5xx bo'lsa 5, 20, 60 soniyadan keyin qayta urinish (timeout da emas: xabar ikki marta chiqmasin) |
 | `baza.js` | Barcha SQL shu yerda |
 | `jadval.js` | Toshkent vaqti va qaysi dars yuborilishi kerakligi |
 | `sozlar.js` | `sozlar/*.json` ni yuklash |
