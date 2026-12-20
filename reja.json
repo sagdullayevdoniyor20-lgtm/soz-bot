@@ -1,5 +1,5 @@
 {
-  "izoh": "Ingliz tili 0 dan — 30 kunlik kontent reja. Telegram'ga avtomatik ketadiganlar: 14:00 kun xatosi, YouTube havolasi bor Shorts/videolar (vaqtidan 5 daqiqa keyin). 09:00 da ADMIN_ID ga kunlik eslatma.",
+  "izoh": "Ingliz tili 0 dan — kontent reja. Telegram'ga avtomatik ketadiganlar: 14:00 kun xatosi, YouTube havolasi bor Shorts/videolar (vaqtidan 5 daqiqa keyin). 09:00 da ADMIN_ID ga kunlik eslatma.",
   "boshlanish": "2026-11-21",
   "kunlar": [
     {
@@ -1056,6 +1056,246 @@
         "notogri": "Sorry for late.",
         "togri": "Sorry I'm late.",
         "izoh": "Keçikkanda: \"Sorry I'm late\" yoki \"Sorry for being late\"."
+      }
+    },
+    {
+      "sana": "2026-12-21",
+      "xato": {
+        "notogri": "I am living here since 2020.",
+        "togri": "I have been living here since 2020.",
+        "izoh": "\"since\" bilan Present Perfect işlatiladi: \"have been living\"."
+      }
+    },
+    {
+      "sana": "2026-12-22",
+      "xato": {
+        "notogri": "She can sings well.",
+        "togri": "She can sing well.",
+        "izoh": "\"can\" dan keyin fe'l asl holida keladi, \"-s\" qöşilmaydi."
+      }
+    },
+    {
+      "sana": "2026-12-23",
+      "xato": {
+        "notogri": "Everybody are here.",
+        "togri": "Everybody is here.",
+        "izoh": "\"everybody\" birlik hisoblanadi: \"is\"."
+      }
+    },
+    {
+      "sana": "2026-12-24",
+      "xato": {
+        "notogri": "I have a lot of homeworks.",
+        "togri": "I have a lot of homework.",
+        "izoh": "\"homework\" sanalmaydigan ot, \"-s\" olmaydi."
+      }
+    },
+    {
+      "sana": "2026-12-25",
+      "xato": {
+        "notogri": "My brother is engineer.",
+        "togri": "My brother is an engineer.",
+        "izoh": "Kasb oldidan \"a\" yoki \"an\" qöyiladi."
+      }
+    },
+    {
+      "sana": "2026-12-26",
+      "xato": {
+        "notogri": "I was born at 2008.",
+        "togri": "I was born in 2008.",
+        "izoh": "Yillar bilan \"in\" işlatiladi: in 2008."
+      }
+    },
+    {
+      "sana": "2026-12-27",
+      "xato": {
+        "notogri": "See you in Monday.",
+        "togri": "See you on Monday.",
+        "izoh": "Hafta kunlari bilan \"on\" işlatiladi."
+      }
+    },
+    {
+      "sana": "2026-12-28",
+      "xato": {
+        "notogri": "I want that you help me.",
+        "togri": "I want you to help me.",
+        "izoh": "\"want\" dan keyin: want + kim + to + fe'l."
+      }
+    },
+    {
+      "sana": "2026-12-29",
+      "xato": {
+        "notogri": "Can you borrow me your pen?",
+        "togri": "Can you lend me your pen?",
+        "izoh": "\"borrow\" — olib turmoq, \"lend\" — berib turmoq."
+      }
+    },
+    {
+      "sana": "2026-12-30",
+      "xato": {
+        "notogri": "It's very hot today, isn't?",
+        "togri": "It's very hot today, isn't it?",
+        "izoh": "Qisqa söroqda olmoş tuşib qolmaydi: \"isn't it?\""
+      }
+    },
+    {
+      "sana": "2026-12-31",
+      "xato": {
+        "notogri": "I am interesting in music.",
+        "togri": "I am interested in music.",
+        "izoh": "\"interested\" — qiziqaman, \"interesting\" — qiziqarli."
+      }
+    },
+    {
+      "sana": "2027-01-01",
+      "xato": {
+        "notogri": "Happy New Years!",
+        "togri": "Happy New Year!",
+        "izoh": "Tabrikda \"Year\" birlikda: Happy New Year!"
+      }
+    },
+    {
+      "sana": "2027-01-02",
+      "xato": {
+        "notogri": "How many money do you have?",
+        "togri": "How much money do you have?",
+        "izoh": "\"money\" sanalmaydi, şuning uçun \"how much\"."
+      }
+    },
+    {
+      "sana": "2027-01-03",
+      "xato": {
+        "notogri": "I'm going to the bed.",
+        "togri": "I'm going to bed.",
+        "izoh": "Uxlaşga ketayotganda \"go to bed\", \"the\" kerak emas."
+      }
+    },
+    {
+      "sana": "2027-01-04",
+      "xato": {
+        "notogri": "He is good in English.",
+        "togri": "He is good at English.",
+        "izoh": "\"Yaxşi biladi\" ma'nosida \"good at\"."
+      }
+    },
+    {
+      "sana": "2027-01-05",
+      "xato": {
+        "notogri": "I look forward to see you.",
+        "togri": "I look forward to seeing you.",
+        "izoh": "\"look forward to\" dan keyin fe'l \"-ing\" bilan keladi."
+      }
+    },
+    {
+      "sana": "2027-01-06",
+      "xato": {
+        "notogri": "I came here before two hours.",
+        "togri": "I came here two hours ago.",
+        "izoh": "\"...oldin\" = \"ago\", vaqtdan keyin qöyiladi."
+      }
+    },
+    {
+      "sana": "2027-01-07",
+      "xato": {
+        "notogri": "People is happy.",
+        "togri": "People are happy.",
+        "izoh": "\"people\" köplik: \"are\"."
+      }
+    },
+    {
+      "sana": "2027-01-08",
+      "xato": {
+        "notogri": "Can you repeat again?",
+        "togri": "Can you repeat that?",
+        "izoh": "\"repeat\" ning özi \"yana\" degani, \"again\" ortiqça."
+      }
+    },
+    {
+      "sana": "2027-01-09",
+      "xato": {
+        "notogri": "I have been to London last year.",
+        "togri": "I went to London last year.",
+        "izoh": "Aniq vaqt (\"last year\") bilan Past Simple işlatiladi."
+      }
+    },
+    {
+      "sana": "2027-01-10",
+      "xato": {
+        "notogri": "I prefer tea than coffee.",
+        "togri": "I prefer tea to coffee.",
+        "izoh": "\"prefer\" bilan \"than\" emas, \"to\" keladi."
+      }
+    },
+    {
+      "sana": "2027-01-11",
+      "xato": {
+        "notogri": "She doesn't like nothing.",
+        "togri": "She doesn't like anything.",
+        "izoh": "Ingliz tilida bir gapda ikki inkor bölmaydi."
+      }
+    },
+    {
+      "sana": "2027-01-12",
+      "xato": {
+        "notogri": "Each students has a book.",
+        "togri": "Each student has a book.",
+        "izoh": "\"each\" dan keyin ot birlikda keladi."
+      }
+    },
+    {
+      "sana": "2027-01-13",
+      "xato": {
+        "notogri": "I made my homework.",
+        "togri": "I did my homework.",
+        "izoh": "Uy vazifasi bilan \"do\" işlatiladi: do homework."
+      }
+    },
+    {
+      "sana": "2027-01-14",
+      "xato": {
+        "notogri": "Do you know where is the station?",
+        "togri": "Do you know where the station is?",
+        "izoh": "Ički savolda söz tartibi oddiy gapdagidek: \"the station is\"."
+      }
+    },
+    {
+      "sana": "2027-01-15",
+      "xato": {
+        "notogri": "This is the man which helped me.",
+        "togri": "This is the man who helped me.",
+        "izoh": "Odam haqida \"who\", narsa haqida \"which\"."
+      }
+    },
+    {
+      "sana": "2027-01-16",
+      "xato": {
+        "notogri": "There is many people here.",
+        "togri": "There are many people here.",
+        "izoh": "Köplikdagi ot bilan \"there are\"."
+      }
+    },
+    {
+      "sana": "2027-01-17",
+      "xato": {
+        "notogri": "I usually am late.",
+        "togri": "I am usually late.",
+        "izoh": "\"usually\" kabi sözlar \"am/is/are\" dan keyin keladi."
+      }
+    },
+    {
+      "sana": "2027-01-18",
+      "xato": {
+        "notogri": "I feel myself bad.",
+        "togri": "I feel bad.",
+        "izoh": "\"Özimni yomon his qilyapman\" inglizçada \"myself\" siz: I feel bad."
+      }
+    },
+    {
+      "sana": "2027-01-19",
+      "xato": {
+        "notogri": "Let's go to cinema.",
+        "togri": "Let's go to the cinema.",
+        "izoh": "\"cinema\" bilan \"the\" kerak: go to the cinema."
       }
     }
   ]

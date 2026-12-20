@@ -47,6 +47,7 @@ Yana `reja.json` (30 kunlik kontent reja: YouTube, Instagram, Telegram) bo'yicha
 ## So'zlar bazasi
 
 - `sozlar/a2.json`, `b1.json`, `b2.json`. Har bir qator: `[so'z, turkum, tarjima, birikma, birikma tarjimasi, gap, gap tarjimasi]`.
+- O'zbekcha maydonlar (tarjima, birikma tarjimasi, gap tarjimasi) yangi alifboda: ş, ç, ğ, ö; tutuq belgisi oddiy `'`. Bitta darajada eski va yangi alifbo aralashmasin: testda boshqa variantlardan ajralib qolib, javobni oshkor qiladi.
 - Turkum: `n`, `v`, `adj`, `adv`. Gapda so'z shakli kvadrat qavsda bo'ladi: `She [lost] her keys.`
 - Qavsdan oldin `a`/`an` turmasin (javobni oshkor qiladi). Tarjimalar 100 belgidan oshmasin (Telegram variant chegarasi).
 - Darslar A2 → B1 → B2 tartibida, har bir daraja ichida turkumlar aralash keladi.

@@ -40,3 +40,33 @@
 | 18-dekabr, juma | 12:00 5 ta kasb inglizça 👩‍🏫 #7<br>19:00 Inglizlar buni eşitsa kuladi 😄 — I will call you when I will come. | 14:30 story: Kun xatosi: Telegram postini story'ga ulaşing<br>18:00 Reels: 5 ta kasb inglizça 👩‍🏫 #7 | ❌ I will call you when I will come. → ✅ I will call you when I come. |
 | 19-dekabr, şanba | 10:00 **uzun:** Rasmli luğat: Kiyimlar 👕 (50 ta söz)<br>12:00 5 ta kiyim inglizça 👕 #1<br>19:00 Inglizlar buni eşitsa kuladi 😄 — The news are good. | 14:30 story: Kun xatosi: Telegram postini story'ga ulaşing<br>18:00 Reels: 5 ta kiyim inglizça 👕 #1 | ❌ The news are good. → ✅ The news is good. |
 | 20-dekabr, yakşanba | 12:00 5 ta kiyim inglizça 👕 #2<br>19:00 Inglizlar buni eşitsa kuladi 😄 — Sorry for late. | 14:30 story: Kun xatosi: Telegram postini story'ga ulaşing<br>18:00 Reels: 5 ta kiyim inglizça 👕 #2 | ❌ Sorry for late. → ✅ Sorry I'm late. |
+| 21-dekabr, duşanba |  |  | ❌ I am living here since 2020. → ✅ I have been living here since 2020. |
+| 22-dekabr, seşanba |  |  | ❌ She can sings well. → ✅ She can sing well. |
+| 23-dekabr, çorşanba |  |  | ❌ Everybody are here. → ✅ Everybody is here. |
+| 24-dekabr, payşanba |  |  | ❌ I have a lot of homeworks. → ✅ I have a lot of homework. |
+| 25-dekabr, juma |  |  | ❌ My brother is engineer. → ✅ My brother is an engineer. |
+| 26-dekabr, şanba |  |  | ❌ I was born at 2008. → ✅ I was born in 2008. |
+| 27-dekabr, yakşanba |  |  | ❌ See you in Monday. → ✅ See you on Monday. |
+| 28-dekabr, duşanba |  |  | ❌ I want that you help me. → ✅ I want you to help me. |
+| 29-dekabr, seşanba |  |  | ❌ Can you borrow me your pen? → ✅ Can you lend me your pen? |
+| 30-dekabr, çorşanba |  |  | ❌ It's very hot today, isn't? → ✅ It's very hot today, isn't it? |
+| 31-dekabr, payşanba |  |  | ❌ I am interesting in music. → ✅ I am interested in music. |
+| 1-yanvar, juma |  |  | ❌ Happy New Years! → ✅ Happy New Year! |
+| 2-yanvar, şanba |  |  | ❌ How many money do you have? → ✅ How much money do you have? |
+| 3-yanvar, yakşanba |  |  | ❌ I'm going to the bed. → ✅ I'm going to bed. |
+| 4-yanvar, duşanba |  |  | ❌ He is good in English. → ✅ He is good at English. |
+| 5-yanvar, seşanba |  |  | ❌ I look forward to see you. → ✅ I look forward to seeing you. |
+| 6-yanvar, çorşanba |  |  | ❌ I came here before two hours. → ✅ I came here two hours ago. |
+| 7-yanvar, payşanba |  |  | ❌ People is happy. → ✅ People are happy. |
+| 8-yanvar, juma |  |  | ❌ Can you repeat again? → ✅ Can you repeat that? |
+| 9-yanvar, şanba |  |  | ❌ I have been to London last year. → ✅ I went to London last year. |
+| 10-yanvar, yakşanba |  |  | ❌ I prefer tea than coffee. → ✅ I prefer tea to coffee. |
+| 11-yanvar, duşanba |  |  | ❌ She doesn't like nothing. → ✅ She doesn't like anything. |
+| 12-yanvar, seşanba |  |  | ❌ Each students has a book. → ✅ Each student has a book. |
+| 13-yanvar, çorşanba |  |  | ❌ I made my homework. → ✅ I did my homework. |
+| 14-yanvar, payşanba |  |  | ❌ Do you know where is the station? → ✅ Do you know where the station is? |
+| 15-yanvar, juma |  |  | ❌ This is the man which helped me. → ✅ This is the man who helped me. |
+| 16-yanvar, şanba |  |  | ❌ There is many people here. → ✅ There are many people here. |
+| 17-yanvar, yakşanba |  |  | ❌ I usually am late. → ✅ I am usually late. |
+| 18-yanvar, duşanba |  |  | ❌ I feel myself bad. → ✅ I feel bad. |
+| 19-yanvar, seşanba |  |  | ❌ Let's go to cinema. → ✅ Let's go to the cinema. |
