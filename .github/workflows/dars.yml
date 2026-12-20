@@ -6,7 +6,9 @@ on:
     # shuning uchun 08:07 dan 23:37 gacha har 30 daqiqada urinish bor. Har bir dars baribir bir marta
     # yuboriladi: ertalabki 08:00–19:59 oralig'ida, kechki 20:00–23:59 oralig'ida (jadval.js).
     - cron: '7,37 3-18 * * *'
-  # Actions sahifasidagi "Run workflow" tugmasi.
+  # Actions sahifasidagi "Run workflow" tugmasi. Asosiy taymer ham shu orqali ishlaydi:
+  # cron-job.org 08:05, 08:35, 20:05, 20:35 (Toshkent) da GitHub API orqali ishga tushiradi
+  # (AGENTS.md, «Tashqi taymer»). Yuqoridagi schedule faqat zaxira.
   workflow_dispatch:
     inputs:
       rejim:

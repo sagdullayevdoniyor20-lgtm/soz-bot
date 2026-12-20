@@ -100,3 +100,13 @@ Yana `reja.json` (30 kunlik kontent reja: YouTube, Instagram, Telegram) bo'yicha
 
 - O'zgarishdan keyin `npm test` ishlatiladi. Testlar tarmoqqa chiqmaydi va vaqtinchalik (`:memory:`) bazada ishlaydi.
 - Kompyuterda ishga tushirish: `npm start`. GitHub'da: Actions → «Dars yuborish» → Run workflow. Rejim: `dars` (vaqti kelgan bo'lsa), `sinov` (hozir ADMIN_ID ga), `sinov-kanal` (hozir kanalga); sinov holatga tegmaydi.
+
+## Tashqi taymer (cron-job.org)
+
+GitHub `schedule` ni ishonchsiz bajaradi: dekabrda `dars.yml` 32 ta urinish o'rniga kuniga 2–3 marta ishga tushgan va darslarning yarmi ketmagan. Shuning uchun darslarni bepul cron-job.org ishga tushiradi, `schedule` esa zaxira bo'lib qoladi.
+
+- So'rov: `POST https://api.github.com/repos/sagdullayevdoniyor20-lgtm/soz-bot/actions/workflows/dars.yml/dispatches`
+- Sarlavhalar: `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`
+- Tana: `{"ref":"main","inputs":{"rejim":"dars"}}`
+- Vaqt: 08:05, 08:35, 20:05, 20:35, vaqt mintaqasi `Asia/Tashkent`. Ikkinchi urinish faqat zaxira: dars bir marta ketadi (`concurrency` va baza).
+- Token: GitHub fine-grained token, faqat `soz-bot` repozitoriyasi, ruxsat `Actions: Read and write`. Token kodga yoki repozitoriyga yozilmaydi, faqat cron-job.org da turadi. Muddati tugasa, yangisini yaratib, cron-job.org dagi sarlavhani almashtirish kerak.
