@@ -5,6 +5,8 @@ import { join } from 'node:path';
 
 export const ESLATMA_VAQTI = '09:00';
 export const XATO_VAQTI = '14:00';
+// GitHub jadvalni soatlab kechiktiradi: kun xatosi shu vaqtgacha kechikib ham yuboriladi.
+export const XATO_OXIRI = '22:00';
 // YouTube'da video chiqqandan keyin Telegram'ga havola shuncha daqiqadan keyin boradi.
 export const HAVOLA_KECHIKISHI = 5;
 
@@ -23,6 +25,11 @@ export function sanaMatni(sana) {
   const [y, o, k] = sana.split('-').map(Number);
   const hafta = HAFTA[new Date(Date.UTC(y, o - 1, k)).getUTCDay()];
   return `${k}-${OYLAR[o - 1]}, ${hafta}`;
+}
+
+function daqiqada(vaqt) {
+  const [s, d] = vaqt.split(':').map(Number);
+  return s * 60 + d;
 }
 
 function vaqtQosh(vaqt, daqiqa) {
@@ -59,7 +66,7 @@ export function kanalPostlari(kun) {
     postlar.push({ kalit: `${kun.sana} ${vaqt} youtube`, vaqt, matn: havolaMatni(video), korinish: true });
   }
   if (kun.xato) {
-    postlar.push({ kalit: `${kun.sana} ${XATO_VAQTI} xato`, vaqt: XATO_VAQTI, matn: xatoMatni(kun.xato), korinish: false });
+    postlar.push({ kalit: `${kun.sana} ${XATO_VAQTI} xato`, vaqt: XATO_VAQTI, oxiri: XATO_OXIRI, matn: xatoMatni(kun.xato), korinish: false });
   }
   return postlar.sort((a, b) => a.vaqt.localeCompare(b.vaqt));
 }
@@ -90,12 +97,13 @@ export function eslatmaMatni(kun) {
 }
 
 // Hozir yuborilishi kerak bo'lganlar: vaqti kelgan (kechikish oynasi ichida) va hali yuborilmagan.
+// Postda `oxiri` bo'lsa, oyna o'sha vaqtgacha, bo'lmasa `kechikish` daqiqa.
 export function vaqtiKelganlar(postlar, daqiqa, yuborilgan = [], kechikish = 120) {
   const bor = new Set(yuborilgan);
   return postlar.filter((p) => {
-    const [s, d] = p.vaqt.split(':').map(Number);
-    const boshi = s * 60 + d;
-    return daqiqa >= boshi && daqiqa < boshi + kechikish && !bor.has(p.kalit);
+    const boshi = daqiqada(p.vaqt);
+    const oxiri = p.oxiri ? daqiqada(p.oxiri) : boshi + kechikish;
+    return daqiqa >= boshi && daqiqa < oxiri && !bor.has(p.kalit);
   });
 }
 

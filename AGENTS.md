@@ -76,6 +76,8 @@ Yana `reja.json` (30 kunlik kontent reja: YouTube, Instagram, Telegram) bo'yicha
 - YouTube Shorts va Instagram'ga avtomatik joylash yo'q: YouTube API orqali tasdiqlanmagan loyihadan yuklangan videolar yopiq (private) bo'lib qoladi. Shorts Studio'da oldindan rejalashtiriladi, Instagram qo'lda.
 - Reja tugashidan oldin keyingi 30 kunni `reja.json` ga qo'shing, keyin `node reja-md.js` va `npm test`.
 
+- Kun xatosi 14:00 dan 22:00 gacha kechikib yuboriladi (`XATO_OXIRI`, `reja.js`): GitHub `reja.yml` ni ko'pincha 16:00 dan keyin ishga tushiradi. YouTube havolasi va admin eslatmasi uchun oyna 2 soat.
+
 ## Ishga tushirish usullari
 
 - **Asosiy usul: GitHub Actions.** `dars.yml` 08:07 dan 23:37 gacha har 30 daqiqada (Toshkent) `bir-marta.js` ni ishga tushiradi. Dars faqat bir marta yuboriladi. GitHub jadvalni soatlab kechiktirishi yoki tashlab ketishi mumkin (2026-yil dekabrda shunday bo'ldi), shuning uchun urinishlar ko'p va oyna keng.

@@ -70,3 +70,33 @@
 | 17-yanvar, yakşanba |  |  | ❌ I usually am late. → ✅ I am usually late. |
 | 18-yanvar, duşanba |  |  | ❌ I feel myself bad. → ✅ I feel bad. |
 | 19-yanvar, seşanba |  |  | ❌ Let's go to cinema. → ✅ Let's go to the cinema. |
+| 20-yanvar, çorşanba |  |  | ❌ I must to go now. → ✅ I must go now. |
+| 21-yanvar, payşanba |  |  | ❌ I have a good news. → ✅ I have good news. |
+| 22-yanvar, juma |  |  | ❌ We arrived to the airport. → ✅ We arrived at the airport. |
+| 23-yanvar, şanba |  |  | ❌ I enjoy to read books. → ✅ I enjoy reading books. |
+| 24-yanvar, yakşanba |  |  | ❌ Give me a water, please. → ✅ Give me some water, please. |
+| 25-yanvar, duşanba |  |  | ❌ He drives very good. → ✅ He drives very well. |
+| 26-yanvar, seşanba |  |  | ❌ I am used to wake up early. → ✅ I am used to waking up early. |
+| 27-yanvar, çorşanba |  |  | ❌ Does she likes tea? → ✅ Does she like tea? |
+| 28-yanvar, payşanba |  |  | ❌ If I will have time, I will come. → ✅ If I have time, I will come. |
+| 29-yanvar, juma |  |  | ❌ My hairs are long. → ✅ My hair is long. |
+| 30-yanvar, şanba |  |  | ❌ I lost the bus. → ✅ I missed the bus. |
+| 31-yanvar, yakşanba |  |  | ❌ She is afraid from dogs. → ✅ She is afraid of dogs. |
+| 1-fevral, duşanba |  |  | ❌ I am in the home. → ✅ I am at home. |
+| 2-fevral, seşanba |  |  | ❌ What means this word? → ✅ What does this word mean? |
+| 3-fevral, çorşanba |  |  | ❌ I am knowing him. → ✅ I know him. |
+| 4-fevral, payşanba |  |  | ❌ He is more tall than me. → ✅ He is taller than me. |
+| 5-fevral, juma |  |  | ❌ This is the most easy way. → ✅ This is the easiest way. |
+| 6-fevral, şanba |  |  | ❌ I go to school by foot. → ✅ I go to school on foot. |
+| 7-fevral, yakşanba |  |  | ❌ I have two brother. → ✅ I have two brothers. |
+| 8-fevral, duşanba |  |  | ❌ Both of them is here. → ✅ Both of them are here. |
+| 9-fevral, seşanba |  |  | ❌ Let's to go! → ✅ Let's go! |
+| 10-fevral, çorşanba |  |  | ❌ He stopped to smoke last year. → ✅ He stopped smoking last year. |
+| 11-fevral, payşanba |  |  | ❌ This film made me to cry. → ✅ This film made me cry. |
+| 12-fevral, juma |  |  | ❌ How is the weather like? → ✅ What is the weather like? |
+| 13-fevral, şanba |  |  | ❌ I am going to shopping. → ✅ I am going shopping. |
+| 14-fevral, yakşanba |  |  | ❌ He entered into the room. → ✅ He entered the room. |
+| 15-fevral, duşanba |  |  | ❌ Congratulations with your new job! → ✅ Congratulations on your new job! |
+| 16-fevral, seşanba |  |  | ❌ The train leaves in 7 o'clock. → ✅ The train leaves at 7 o'clock. |
+| 17-fevral, çorşanba |  |  | ❌ She works like a teacher. → ✅ She works as a teacher. |
+| 18-fevral, payşanba |  |  | ❌ I am looking my keys. → ✅ I am looking for my keys. |

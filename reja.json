@@ -1297,6 +1297,246 @@
         "togri": "Let's go to the cinema.",
         "izoh": "\"cinema\" bilan \"the\" kerak: go to the cinema."
       }
+    },
+    {
+      "sana": "2027-01-20",
+      "xato": {
+        "notogri": "I must to go now.",
+        "togri": "I must go now.",
+        "izoh": "\"must\" dan keyin \"to\" qöyilmaydi."
+      }
+    },
+    {
+      "sana": "2027-01-21",
+      "xato": {
+        "notogri": "I have a good news.",
+        "togri": "I have good news.",
+        "izoh": "\"news\" sanalmaydi, oldiga \"a\" qöyilmaydi."
+      }
+    },
+    {
+      "sana": "2027-01-22",
+      "xato": {
+        "notogri": "We arrived to the airport.",
+        "togri": "We arrived at the airport.",
+        "izoh": "\"arrive to\" deyilmaydi: arrive at the airport, arrive in London."
+      }
+    },
+    {
+      "sana": "2027-01-23",
+      "xato": {
+        "notogri": "I enjoy to read books.",
+        "togri": "I enjoy reading books.",
+        "izoh": "\"enjoy\" dan keyin fe'l \"-ing\" bilan keladi."
+      }
+    },
+    {
+      "sana": "2027-01-24",
+      "xato": {
+        "notogri": "Give me a water, please.",
+        "togri": "Give me some water, please.",
+        "izoh": "\"water\" sanalmaydi: \"some water\" yoki \"a glass of water\"."
+      }
+    },
+    {
+      "sana": "2027-01-25",
+      "xato": {
+        "notogri": "He drives very good.",
+        "togri": "He drives very well.",
+        "izoh": "Fe'lni raviş izohlaydi: \"good\" emas, \"well\"."
+      }
+    },
+    {
+      "sana": "2027-01-26",
+      "xato": {
+        "notogri": "I am used to wake up early.",
+        "togri": "I am used to waking up early.",
+        "izoh": "\"be used to\" (odatlangan) dan keyin fe'l \"-ing\" bilan keladi."
+      }
+    },
+    {
+      "sana": "2027-01-27",
+      "xato": {
+        "notogri": "Does she likes tea?",
+        "togri": "Does she like tea?",
+        "izoh": "\"does\" bor joyda fe'lga \"-s\" qöşilmaydi."
+      }
+    },
+    {
+      "sana": "2027-01-28",
+      "xato": {
+        "notogri": "If I will have time, I will come.",
+        "togri": "If I have time, I will come.",
+        "izoh": "\"if\" dan keyingi şartda \"will\" işlatilmaydi."
+      }
+    },
+    {
+      "sana": "2027-01-29",
+      "xato": {
+        "notogri": "My hairs are long.",
+        "togri": "My hair is long.",
+        "izoh": "Soç haqida \"hair\" birlikda işlatiladi."
+      }
+    },
+    {
+      "sana": "2027-01-30",
+      "xato": {
+        "notogri": "I lost the bus.",
+        "togri": "I missed the bus.",
+        "izoh": "Avtobusga ulgurmay qoliş — \"miss\", \"lose\" esa yöqotiş."
+      }
+    },
+    {
+      "sana": "2027-01-31",
+      "xato": {
+        "notogri": "She is afraid from dogs.",
+        "togri": "She is afraid of dogs.",
+        "izoh": "\"afraid\" dan keyin \"of\" keladi."
+      }
+    },
+    {
+      "sana": "2027-02-01",
+      "xato": {
+        "notogri": "I am in the home.",
+        "togri": "I am at home.",
+        "izoh": "\"Uydaman\" — \"at home\", \"the\" kerak emas."
+      }
+    },
+    {
+      "sana": "2027-02-02",
+      "xato": {
+        "notogri": "What means this word?",
+        "togri": "What does this word mean?",
+        "izoh": "Savolda \"does\" kerak, \"mean\" esa gap oxiriga ötadi."
+      }
+    },
+    {
+      "sana": "2027-02-03",
+      "xato": {
+        "notogri": "I am knowing him.",
+        "togri": "I know him.",
+        "izoh": "\"know\" holat fe'li: odatda \"-ing\" bilan işlatilmaydi."
+      }
+    },
+    {
+      "sana": "2027-02-04",
+      "xato": {
+        "notogri": "He is more tall than me.",
+        "togri": "He is taller than me.",
+        "izoh": "Qisqa sifatlarga \"-er\" qöşiladi: tall → taller."
+      }
+    },
+    {
+      "sana": "2027-02-05",
+      "xato": {
+        "notogri": "This is the most easy way.",
+        "togri": "This is the easiest way.",
+        "izoh": "\"easy\" ning orttirma şakli — \"the easiest\"."
+      }
+    },
+    {
+      "sana": "2027-02-06",
+      "xato": {
+        "notogri": "I go to school by foot.",
+        "togri": "I go to school on foot.",
+        "izoh": "Piyoda — \"on foot\". Transport bilan esa \"by\": by bus, by car."
+      }
+    },
+    {
+      "sana": "2027-02-07",
+      "xato": {
+        "notogri": "I have two brother.",
+        "togri": "I have two brothers.",
+        "izoh": "Ikki va undan köp bölsa, otga \"-s\" qöşiladi."
+      }
+    },
+    {
+      "sana": "2027-02-08",
+      "xato": {
+        "notogri": "Both of them is here.",
+        "togri": "Both of them are here.",
+        "izoh": "\"both\" ikkitani bildiradi, şuning uçun \"are\"."
+      }
+    },
+    {
+      "sana": "2027-02-09",
+      "xato": {
+        "notogri": "Let's to go!",
+        "togri": "Let's go!",
+        "izoh": "\"let's\" dan keyin \"to\" qöyilmaydi."
+      }
+    },
+    {
+      "sana": "2027-02-10",
+      "xato": {
+        "notogri": "He stopped to smoke last year.",
+        "togri": "He stopped smoking last year.",
+        "izoh": "Taşladi — \"stopped smoking\". \"stopped to smoke\" — çekiş uçun töxtadi."
+      }
+    },
+    {
+      "sana": "2027-02-11",
+      "xato": {
+        "notogri": "This film made me to cry.",
+        "togri": "This film made me cry.",
+        "izoh": "\"make + kim\" dan keyin fe'l \"to\" siz keladi."
+      }
+    },
+    {
+      "sana": "2027-02-12",
+      "xato": {
+        "notogri": "How is the weather like?",
+        "togri": "What is the weather like?",
+        "izoh": "\"like\" bilan \"what\" işlatiladi. \"How is the weather?\" ham töğri."
+      }
+    },
+    {
+      "sana": "2027-02-13",
+      "xato": {
+        "notogri": "I am going to shopping.",
+        "togri": "I am going shopping.",
+        "izoh": "\"go shopping\" — \"to\" kerak emas."
+      }
+    },
+    {
+      "sana": "2027-02-14",
+      "xato": {
+        "notogri": "He entered into the room.",
+        "togri": "He entered the room.",
+        "izoh": "Xonaga kiriş haqida \"enter\" dan keyin \"into\" kerak emas."
+      }
+    },
+    {
+      "sana": "2027-02-15",
+      "xato": {
+        "notogri": "Congratulations with your new job!",
+        "togri": "Congratulations on your new job!",
+        "izoh": "\"congratulations\" dan keyin \"on\" keladi."
+      }
+    },
+    {
+      "sana": "2027-02-16",
+      "xato": {
+        "notogri": "The train leaves in 7 o'clock.",
+        "togri": "The train leaves at 7 o'clock.",
+        "izoh": "Aniq soat bilan \"at\" işlatiladi."
+      }
+    },
+    {
+      "sana": "2027-02-17",
+      "xato": {
+        "notogri": "She works like a teacher.",
+        "togri": "She works as a teacher.",
+        "izoh": "Kasb haqida \"as\". \"like a teacher\" — öqituvçiga öxşab."
+      }
+    },
+    {
+      "sana": "2027-02-18",
+      "xato": {
+        "notogri": "I am looking my keys.",
+        "togri": "I am looking for my keys.",
+        "izoh": "Qidiriş — \"look for\"."
+      }
     }
   ]
 }

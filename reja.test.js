@@ -50,6 +50,17 @@ test("vaqti kelganlar: oyna ichida va hali yuborilmaganlar", () => {
   assert.deepEqual(vaqtiKelganlar(postlar, 16 * 60 + 30), []);
 });
 
+test('kun xatosi 22:00 gacha kechikib yuboriladi, boshqa postlar 2 soat', () => {
+  const kun = { sana: '2026-01-01', youtube: [{ vaqt: '12:00', nomi: 'A', havola: 'https://youtube.com/shorts/x' }], xato: { notogri: 'a', togri: 'b', izoh: 'c' } };
+  const kalitlar = (daqiqa, yuborilgan) => vaqtiKelganlar(kunIshlari(kun, '1'), daqiqa, yuborilgan).map((p) => p.kalit);
+  const xato = '2026-01-01 14:00 xato';
+  assert.deepEqual(kalitlar(13 * 60 + 59), ['2026-01-01 12:05 youtube']);
+  assert.deepEqual(kalitlar(16 * 60 + 3), [xato]);
+  assert.deepEqual(kalitlar(21 * 60 + 59), [xato]);
+  assert.deepEqual(kalitlar(22 * 60), []);
+  assert.deepEqual(kalitlar(16 * 60 + 3, [xato]), []);
+});
+
 test("adminsiz eslatma yuborilmaydi", () => {
   const kun = reja.kunlar[0];
   assert.ok(!kunIshlari(kun, undefined).some((i) => i.qayerga === 'admin'));
